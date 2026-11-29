@@ -42,11 +42,9 @@ Best Buy: APC Power Cord Kit (6 Each) Locking C13 to C14 1.8m (AP8706S-NA)
 Best Buy: APC Power Cord Kit (6 ea), Locking, C13 to C14, 1.2m, North America
 Best Buy: APC SRT2200RMXLA SMART-UPS SRT 2200VA RM UPS (RACK-MOUNTABLE) AC 120 V 1.8 KW 2200 VA RS-232, USB OUTPUT CONNECTORS: 7 2
 Best Buy: APC Service/Support - 1 Year Extended Warranty - Service
-Best Buy: APC Service/Support - 3 Year Extended Warranty - Service
 Best Buy: APC Smart-UPS 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS C 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS X 2200VA Rack/Tower LCD 200-240V
-Best Buy: APC UP BX 1350VA 10 Outlets AVR interface Back UPS Pro (BX1350M)
 Best Buy: APC by Schneider Electric Replacement Battery Cartridge #163 APCRBC163
 Best Buy: APC by Schneider Electric Smart-UPS 750VA LCD 120V with SmartConnect
 Best Buy: APC by Schneider Electric Smart-UPS SRT 1500VA 120V
@@ -185,6 +183,7 @@ Best Buy: Cisco Power Module (PWR-IE170W-PC-AC=)
 Best Buy: Cisco Power Module - 110 V Ac, 220 V Ac
 Best Buy: Cisco Power Supply
 Best Buy: Cisco Power Supply
+Best Buy: Cisco Power Supply
 Best Buy: Cisco Power Supply (PWRC5125WAC)
 Best Buy: Cisco Standard Power Cord
 Best Buy: Cisco UCSC-PSU1-770W AC Hot-plug Power Supply for 1u C-series Rack Server - 770 watt
@@ -318,7 +317,6 @@ Best Buy: Extreme Networks Summit 715w Ac Psu Fb - 715 W
 Best Buy: Fractal Design Ion+ 560P Power Supply
 Best Buy: Funcool USB 3.1 Type C Power Adapter 61W Charger For Apple Macbook Laptop Power Supply
 Best Buy: Furman PL-PRO C 20A Power Conditioner with Voltmeter
-Best Buy: G-Shape Smart Wake-Up Light Alarm Clock with Bluetooth Speaker & Wireless Charging, App-Controlled Sound and Lighting
 Best Buy: G2 PDU ENV 3 TEMP AND 1 HUMID SENSOR
 Best Buy: GPU VGA PCIe 8 Pin U Turn 180 Degree Angle Connector Power Adapter Board for Desktop Graphics Card-Standard Type 2 Pack-re
 Best Buy: GSP12001000 – 12V DC 10A Regulated Power Supply
@@ -368,7 +366,6 @@ Best Buy: HP 880 Power Supply 280W - Compatible with ProDesk 600, 680, 800, 880,
 Best Buy: HP AC Power Supply
 Best Buy: HP ARUBA X371 12VDC 250W PS (JL085A#ABA)
 Best Buy: HP ARUBA X372 54VDC 1050W PS (JL087A#ABA)
-Best Buy: HP Compaq 8000 8100 6000 SFF 240W Power Supply - Model 611481-001, 613762-001
 Best Buy: HP Compaq D10-240P2A PC9055 PC9058 PS-4241-9HF 240W SFF Power Supply 508152-001
 Best Buy: HP Compaq DC7700 SFF 240W Power Supply - Model DPS-240FB-2A, Tested and Original
 Best Buy: HP Compaq Pro 6000 6005 6200 6300 6305 240W SFF Power Supply 503375-001 508152-001
@@ -390,7 +387,6 @@ Best Buy: HP Power Adapter
 Best Buy: HP Power Supply
 Best Buy: HP ProDesk 400 G4 SFF 180W Power Supply - Model PA-1181-7 (906189-001) - Brand New
 Best Buy: HP Prodesk L08417-002 250W SFF Desktop Power Supply - Reliable Power for Your Desktop
-Best Buy: HP RP5800 240W Power Supply - Model 659193-001 for Reliable Performance
 Best Buy: HP Redundant Jumper Power Interconnect Cable
 Best Buy: HP X361 150W AC Power Supply
 Best Buy: HP X362 720W 100-240VAC to 56VDC PoE Power Supply
@@ -453,7 +449,6 @@ Best Buy: High-Performance Dell Precision 3420 180W Power Supply - Model DPS-180
 Best Buy: High-Performance HP 280 G4 MT Power Supply - Model PA-1181-6HY D16-180P1B
 Best Buy: High-Quality 14" FHD LCD Screen for Dell Latitude E7440, E6440, E7450, E5450, and 3450 Laptops
 Best Buy: High-Quality Dell 260W Power Supply for 7080MT, 7070, 7060, and 3050M Models
-Best Buy: High-Quality HP 4300 4000 SFF Power Supply - Model CFH0240FWWB, 611480-002, 700506-001
 Best Buy: Hp Aruba X372 54vdc 680w 100-240vac Power Supply
 Best Buy: IBM Lenovo 7303 SFF 280W Power Supply - Model PC7001, New Condition
 Best Buy: In-Win 350W ATX 12cm Fan 20+4pin (IW-IP-S350CQ2-0 H)
