@@ -21,30 +21,40 @@ Best Buy: 6OUTLET POWER STRIP RIGHT ANGLE
 Best Buy: 6ft Heavy Duty Pwr Ext Cord
 Best Buy: 750W N1
 Best Buy: 800W FS 48VDC HT PLUG LH POWER
+Best Buy: 850W GQ Power Supply
 Best Buy: 8Pin PCI Express Male To Dual LP4 4Pin Molex IDE Power Cable Adapter
 Best Buy: 9PX 1.5K RT EBM
 Best Buy: 9PX 1500 120V RT W/NMC 5-15P
 Best Buy: 9PX 1500 RT LV
 Best Buy: 9PX 700 120V RT 5-15P 8OUT
+Best Buy: 9PXM 4KVA SPLIT-PHASE POWER MODULE
 Best Buy: ACER 250W Power Supply with 6-Pin Connector - Model PA-2251-2AB, PA-2251-2, FSP250-20TGPAA
 Best Buy: ALITOVE DC 12V 20A 240W Power Supply Transformer Switch AC 110V/220V to DC 12V 20amp Switching Adapter Converter Drive..
 Best Buy: AMERICAN POWER CONVERSION APC Symmetra LX Intelligence Module SYMIM5
+Best Buy: AMERICAN POWER CONVERSION Combination Lock Handles (Qty 2) AR8132A
 Best Buy: APC - Backplate Kit
+Best Buy: APC - SYPD11 Power Backplate
 Best Buy: APC 10A Power Cord Kit Locking C13 to C14 0.6m (AP8702S-NA)
 Best Buy: APC 750VA 600W 120V Corded Electric Rackmount Convertible Black Power Supplie (SMX750CNC)
 Best Buy: APC AP8716R Standard Power Cord
+Best Buy: APC AP8716S Standard Power Cord
 Best Buy: APC AP9567 BASIC 100V,120V 15A 10 FT RACK PDU, BASIC, ZERO U, 15A, 100/120V, (14) 5-15
 Best Buy: APC BY SCHNEIDER ELECTRIC BASIC RACK 1U POWER DISTRIBUTION STRIP RACK-MOUNTABLE AC 120 V 10 X POWER NEMA 5-15 AP9562
 Best Buy: APC BY SCHNEIDER ELECTRIC RM PDU BASIC 1U 208V 16A-12 C13 RCPTLS AP9566
+Best Buy: APC Back-UPS RS BR1500GI 1500VA Tower UPS
 Best Buy: APC Metered Rack AP8881 42-Outlets 11kW PDU
 Best Buy: APC Power Cord C19 to L6-30P 2.4m (AP9896)
+Best Buy: APC Power Cord Kit (6 Each) Locking 1.2m C19 to C20 (AP8714S)
 Best Buy: APC Power Cord Kit (6 Each) Locking C13 to C14 1.8m (AP8706S-NA)
 Best Buy: APC Power Cord Kit (6 ea), Locking, C13 to C14, 1.2m, North America
+Best Buy: APC SMART-UPS ON-LINE 2700 WATTS /3000 VA INPUT 208V /OUTPUT 208V INTERFACE PORT RJ-45 SERIAL SMARTSLOT USB EXTENDED RUN
 Best Buy: APC SRT2200RMXLA SMART-UPS SRT 2200VA RM UPS (RACK-MOUNTABLE) AC 120 V 1.8 KW 2200 VA RS-232, USB OUTPUT CONNECTORS: 7 2
 Best Buy: APC Service/Support - 1 Year Extended Warranty - Service
 Best Buy: APC Smart-UPS 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS C 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS X 2200VA Rack/Tower LCD 200-240V
+Best Buy: APC Standard Power Cord
+Best Buy: APC UP BX 1350VA 10 Outlets AVR interface Back UPS Pro (BX1350M)
 Best Buy: APC by Schneider Electric Replacement Battery Cartridge #163 APCRBC163
 Best Buy: APC by Schneider Electric Smart-UPS 750VA LCD 120V with SmartConnect
 Best Buy: APC by Schneider Electric Smart-UPS SRT 1500VA 120V
@@ -92,6 +102,7 @@ Best Buy: Apple iMac A1312 Power Supply 310W ADP-310AF B PA-2311-02A
 Best Buy: Apple iMac A1418 185W Power Supply for 2012-2015 Models - ADP-185BF
 Best Buy: Aruba 240W Power Supply (JL819A)
 Best Buy: Aruba 6400 6400 3000W Power Supply With C20 Inlet Adapter (R0X36AABA)
+Best Buy: Aruba Power Supply (JW657A)
 Best Buy: Aruba Power Supply (R3T90A)
 Best Buy: Aruba Proprietary Power Supply
 Best Buy: Aruba X372 54VDC 1600W 110-240VAC Power Supply JL670A#ABA
@@ -113,7 +124,6 @@ Best Buy: Battery Doctor 20532 On & off Illuminated 20-Amp Red Rocker for 12 x 3
 Best Buy: Battery Doctor 21020 Side-Terminal Battery Wrench
 Best Buy: Belkin 6-Outlets Power Strip
 Best Buy: Belkin Components Strip X 12inch Cord 6-outlet Power
-Best Buy: Benfei 2 Pack 6-Pin PCIe to 8-Pin PCIe Adapter Power Cable - 4 Inches
 Best Buy: Blue Sea 2002 PowerPost High Amperage Cable Connector 5/16 Stud
 Best Buy: Blue Sea 2019 PowerBar Common BusBar - Dual 3/8 x 16 - 2019
 Best Buy: Blue Sea 2138 Medium Duty Push Button Reset - Only - 15A - 2138
@@ -188,6 +198,7 @@ Best Buy: Cisco Power Supply (PWRC5125WAC)
 Best Buy: Cisco Standard Power Cord
 Best Buy: Cisco UCSC-PSU1-770W AC Hot-plug Power Supply for 1u C-series Rack Server - 770 watt
 Best Buy: Cooler Master V Platinum 1600W V2 ATX 3.1 Full Modular PSU, 80+ Platinum, Dual 90° 12V-2x6 For Dual RTX 4000 Support , Purple Anodic-Coated Heat Sink, Mobius Fan
+Best Buy: CoolerMaster Power Supply MPY-7501-SFHAGV-US V SFX Gold 750 80+GoldFull Modular Retail
 Best Buy: CoolerMaster Power Supply MPY-8501-SFHAGV-US V SFX Gold 850 80+GoldFull Modular Retail
 Best Buy: Coolmax ZX-500 500W 80Plus ATX12V/EPS12V, 140mm fan, SLI ready Power Supply_Black color
 Best Buy: Coolmax ZX-500 ATX12V & EPS12V Power Supply (14504)
@@ -199,6 +210,7 @@ Best Buy: Cougar POLAR X2 1050 - PSU
 Best Buy: CyberPower Battery Kit
 Best Buy: CyberPower M1100XL Medical UPS Systems - 1100VA/880W, 120 VAC, NEMA 5-15P-HG, Mini-Tower, 6 Outlets, LCD, PowerPanel
 Best Buy: CyberPower OL1500RTXL2UN 1.5KVA Online UPS 2U sine wave LCD 100-125V RMCARD205 RT 3YR WTY
+Best Buy: CyberPower Professional P3WU 3-Outlet Surge Suppressor/Protector
 Best Buy: CyberPower UPS Battery Pack
 Best Buy: Cyberpower Systems 1050W Non-Modular Power Supply - (PR1500LCDN)
 Best Buy: Cyberpower Systems 2700W Non-Modular Power Supply - (OL3000RTXL2U)
@@ -243,18 +255,10 @@ Best Buy: Dell Optiplex 3040 5040 7040 and Inspiron 3650 3656 180W Switching Pow
 Best Buy: Dell Optiplex 3050 7050 3668 MT 360W Power Supply - Reliable Replacement L360EBM-00
 Best Buy: Dell Optiplex 3050 7050 3668 MT 360W Power Supply H360EGM-00 for Reliable Performance
 Best Buy: Dell Optiplex 3060 Vostro 3470 200W Power Supply MNRC2 - Reliable & Efficient
-Best Buy: Dell Optiplex 3080 5080 7080 SFF Power Supply - 200W, Model 5TVM5, Brand New
-Best Buy: Dell Optiplex 3080 SFF Power Supply 200W - Model K92TW - Reliable Performance for Your Desktop
 Best Buy: Dell Optiplex 365W Power Supply for Models 3020, 7020, 9020 & Precision T1700
 Best Buy: Dell Optiplex 7060 7070 H360EGM-00 360W Power Supply for Reliable Performance
 Best Buy: Dell Optiplex 7080 MT 260W Power Supply - Model T5K83, Brand New, Reliable Performance
 Best Buy: Dell Optiplex 7080 MT Power Supply 260W - Model 2KG1D, Brand New, 2kg
-Best Buy: Dell Optiplex 7080 SFF 200W Power Supply - Model 0664DM for Reliable Performance
-Best Buy: Dell Optiplex 7080 SFF 200W Power Supply - Model 0K92TW for Reliable Performance
-Best Buy: Dell Optiplex 7080 SFF 200W Power Supply - Reliable Performance with KMJP5 Part Number
-Best Buy: Dell Optiplex 7080 SFF 200W Power Supply Unit - Model HJ34C, 0HJ34C for Reliable Performance
-Best Buy: Dell Optiplex 7080 SFF Power Supply - 200W Replacement for Reliable Performance
-Best Buy: Dell Optiplex 7080 SFF Power Supply 200W - Model 0VFXXF, Brand New, High Efficiency
 Best Buy: Dell Optiplex 7090 300W Power Supply - Model 352NR, Brand New
 Best Buy: Dell Optiplex 7090 300W Power Supply - Model 63HW7, Brand New Performance Upgrade
 Best Buy: Dell Optiplex 7090 Tower 300 Watt Power Supply - Reliable Performance and Compatibility
@@ -275,7 +279,6 @@ Best Buy: Dell PowerEdge R720 R720xd 1100W Power Supply - Model YT39Y - New Repl
 Best Buy: Dell Precision T5500 Workstation Power Supply Wiring Harness - R166H
 Best Buy: Dell Slim Power Adapter - 65 Watt 332-1831
 Best Buy: Dell Slim Power Adapter - 90 Watt 332-1833
-Best Buy: Dell Studio XPS 435T / 9000 475W Power Supply F217J - Brand New
 Best Buy: Dell Studio XPS 9100 Precision T3400 525W Power Supply M1J3H - Brand New Replacement
 Best Buy: Dell VNJGY D4NX6 1100W 48V DC Power Supply PSU-to-I/O Reverse Airflow – Brand New
 Best Buy: Dell Vostro 3470 Inspiron 3470 200W Power Supply with 6+4 Pin Connector
@@ -286,6 +289,7 @@ Best Buy: Delta Electronics 500W Switching Power Supply Module DPS-500AB-9 A for
 Best Buy: Dymo AC Adapter
 Best Buy: EPower 600W ATX12V 2.3 Single 120mm Cooling Fan (EP-600PM)
 Best Buy: EPower OP-FLEX-300W1 TOPOWER 300W FLEX POWER SUPPLY With -5V (TOP-FLEX-300W1)
+Best Buy: EVGA 1000 GQ Power Supply
 Best Buy: EVGA 400W POWER SUPPLY ATX12V/EPS12V 120 V AC, 220 V AC INPUT VOLTAGE 3.3 V DC, 5 V DC, 12 V DC, -12 V DC, 5 V DC OUTPUT
 Best Buy: EVGA 550 N1
 Best Buy: EVGA 650 GQ Power Supply
@@ -296,6 +300,7 @@ Best Buy: EVGA SuperNOVA 650 G5 Power Supply
 Best Buy: EVGA SuperNOVA 850 G5 Power Supply
 Best Buy: EXP GDC FLEX(1U) to SFX Bracket SFX to FLEX Adapter Holder for TH3P4G3 Thunderbolt-Compatible GPU Do
 Best Buy: Eaton 1000VA UPS Battery Backup - (9PX1000RT)
+Best Buy: Eaton 5P Rackmount UPS
 Best Buy: Eaton 5S UPS
 Best Buy: Eaton 5SC UPS
 Best Buy: Eaton 5SC UPS
@@ -317,6 +322,7 @@ Best Buy: Extreme Networks Summit 715w Ac Psu Fb - 715 W
 Best Buy: Fractal Design Ion+ 560P Power Supply
 Best Buy: Funcool USB 3.1 Type C Power Adapter 61W Charger For Apple Macbook Laptop Power Supply
 Best Buy: Furman PL-PRO C 20A Power Conditioner with Voltmeter
+Best Buy: G-Shape Smart Wake-Up Light Alarm Clock with Bluetooth Speaker & Wireless Charging, App-Controlled Sound and Lighting
 Best Buy: G2 PDU ENV 3 TEMP AND 1 HUMID SENSOR
 Best Buy: GPU VGA PCIe 8 Pin U Turn 180 Degree Angle Connector Power Adapter Board for Desktop Graphics Card-Standard Type 2 Pack-re
 Best Buy: GSP12001000 – 12V DC 10A Regulated Power Supply
@@ -330,13 +336,11 @@ Best Buy: Genuine Dell 200W Power Supply for Optiplex 780, 790, 990, 7010, 9010,
 Best Buy: Genuine Dell 305W Power Supply for Dimension and Optiplex Models - L305P-03
 Best Buy: Genuine Dell 500W Power Supply Unit D500EPM-00 for 5080MT and 7080MT Models
 Best Buy: Genuine Dell 750W Power Supply for Precision 490, 690 & PowerEdge SC1430 - Model U9692
-Best Buy: Genuine Dell Inspiron 15 7558 45W 19.5V 2.31A AC Power 4H6NV CDF57 D0KFY X9RG3
 Best Buy: Genuine Dell Inspiron 3847 Power Supply 300W B300NM-01 - Reliable and Efficient
 Best Buy: Genuine Dell Inspiron One 2330 & Optiplex 9010 AIO Power Supply - 200W Replacement
 Best Buy: Genuine Dell Optiplex 240W Power Supply for 390, 790, 960, 990 - Reliable and Efficient
 Best Buy: Genuine Dell Optiplex 3050 5050 7050 240W Power Supply - Model 5WNDJ DK87P 22M8Y
 Best Buy: Genuine Dell Optiplex 760 780 960 255W Power Supply - Model L255P-01
-Best Buy: Genuine Dell Studio XPS 435T Power Supply - 475W Replacement for Reliable Performance
 Best Buy: Genuine Dell TFX 250W Power Supply for Select Dell and HP Models - Part Numbers 0375CN, 375CN, 3MV8H & More
 Best Buy: Genuine Dell XPS 15 9550 Laptop Battery - 84Wh, 6 Cells, Black
 Best Buy: Genuine Fujitsu Sanken 60W AC Adapter Charger for Scanners - 24V 2.65A with 5.5mm Connector
@@ -361,6 +365,7 @@ Best Buy: HP 250W Small Form Factor Power Supply - Model D16-250P1A, EPA92 Certi
 Best Buy: HP 280 Pro G5 G6 SFF 310W Power Supply - Model D18-310P1A, Brand New
 Best Buy: HP 280W Desktop Power Supply - Model PS-4281-1HA for Reliable Performance
 Best Buy: HP 48V50W ACDC power adapter type C (DCR3K01ACA)
+Best Buy: HP 5400R 1100W PoE+ zl2 Power Supply
 Best Buy: HP 705ED 800ED SFF Computer Power Supply 702309-002
 Best Buy: HP 880 Power Supply 280W - Compatible with ProDesk 600, 680, 800, 880, and G2 Series
 Best Buy: HP AC Power Supply
@@ -389,6 +394,7 @@ Best Buy: HP ProDesk 400 G4 SFF 180W Power Supply - Model PA-1181-7 (906189-001)
 Best Buy: HP Prodesk L08417-002 250W SFF Desktop Power Supply - Reliable Power for Your Desktop
 Best Buy: HP Redundant Jumper Power Interconnect Cable
 Best Buy: HP X361 150W AC Power Supply
+Best Buy: HP X362 1110W 115-240VAC to 56VDC PoE Power Supply
 Best Buy: HP X362 720W 100-240VAC to 56VDC PoE Power Supply
 Best Buy: HP Z230S Z230T SFF Computer Power Supply - Model 702309-002 for Reliable Performance
 Best Buy: HP Z420 600W Power Supply DPS-600UB - Reliable Performance for Your Workstation
@@ -397,9 +403,11 @@ Best Buy: HPE 1000W Flex Slot Titanium Hot Plug Power Supply Kit (P03178B21)
 Best Buy: HPE 12V/36W AC/DC Power Adapter Type A R3J99A
 Best Buy: HPE 12V/36W AC/DC Power Adapter Type B R3K00A-New
 Best Buy: HPE 1600W Flex Slot Platinum Hot Plug Low Halogen Power Supply Kit
+Best Buy: HPE 800W Flex Slot Platinum Hot Plug Low Halogen Power Supply Kit (865414-B21)
 Best Buy: HPE 800W Flex Slot Platinum Hot Plug Low Halogen Power Supply Kit (P38995B21)
 Best Buy: HPE 850W Power Supply (JL601A#ABA)
 Best Buy: HPE ARUBA HP HP J9829A 5400R 1100W POE+ ZL2 POWER SUPPLY 700 POWER SUPPLY J9829A#ABA J9829AABA
+Best Buy: HPE Aruba X371 12VDC 250W 100-240VAC Power Supply
 Best Buy: HPE Aruba X372 54VDC 680W 100-240VAC Power Supply
 Best Buy: HPE Aruba X372 54VDC 680W 100-240VAC Power Supply (JL086A#ABA)
 Best Buy: HPE FlexFabric 5710 450W Front-to-Back AC Power Supply (JL592A#ABA)
@@ -424,7 +432,6 @@ Best Buy: High-Performance 280W Power Supply for Lenovo Thinkcentre A58 - Model 
 Best Buy: High-Performance 305W Power Supply for Dell OPTIPLEX 780 and 980 MT - Model AC305AM-00
 Best Buy: High-Performance 375W Dell Power Supply for Precision 380, 390 & Optiplex GX320 - Model UP173
 Best Buy: High-Performance 460W Power Supply for Dell XPS 8950 - Model H460EBS-00
-Best Buy: High-Performance 475W Power Supply for Dell Studio XPS 435 / 8000 - Model F217J
 Best Buy: High-Performance 750W Dell Power Supply for PowerEdge R630, R730, T430, and More
 Best Buy: High-Performance 750W Dell Power Supply for R730, R730xd, R630, T430, T630 - Model D750E-S6
 Best Buy: High-Performance 750W Power Supply for Dell R730, R730xd, R630, T430, and T630 Models
@@ -480,11 +487,13 @@ Best Buy: Juniper Redundant Power Supply (JPSU-920-AC-AFO)
 Best Buy: Kensington SD2400T Thunderbolt 3 Dual 4K Nano Dock with Power Delivery
 Best Buy: LENOVO 200-240Vac 260W POWER SUPPLY 00PC765
 Best Buy: LENOVO 450W PLATINUM HOT-SWAP POWER SUPPLY 2649 (4P57A12649)
+Best Buy: LENOVO REDUNDANT POWER SUPPLY 0A89426
 Best Buy: LENOVO THINKSERVER HOT SWAP REDUNDANT POWER SUPPLY - 0A89427
 Best Buy: LRS-150-24 Switching Power Supply, Single Output, 24V, 6.5A, 156W, 6.26" L x 3.82" W x 1.18" H
 Best Buy: LRS-75-24 Enclosed Switching Power Supply, Single Output, 24V, 3.2A, 76.8W, 3.9" L x 3.82" W x 1.18" H
 Best Buy: Laptopking B140HAN03.2 LCD Display Compatible with ASUS Chromebook Flip C434 C434T C434TA-DSM4T C434TA-DS588T 14" LCD Display Touch Screen Digital Assembly
 Best Buy: Laptopking LCD Screen Replacement for NT140WHM-T00 V8.4 LCD OnCell-Touch Screen Replacement HD 1366X768 LED 14.0" WideScreen Display (Only for V8.4, Not for Others)
+Best Buy: Lenovo - power supply - hot-plug - 750 Watt (7N67A00883)
 Best Buy: Lenovo 135W AC Adapter (Slim Tip)
 Best Buy: Lenovo 180W Power Supply FSP180-30SBV for Reliable Performance
 Best Buy: Lenovo 210W Power Supply for M710t, M720t, M720s, M910t, M920s - Model 00PC746
@@ -518,7 +527,6 @@ Best Buy: MSI GF65 Thin 9sexr-229fr Gaming Laptop DC Power Jack Charging Port Re
 Best Buy: MSI GT72 DC Jack Port Replacement for Models 6QD, 6QE, 6QF, and More
 Best Buy: MSI Katana GF66 11UE/GF66 11UG DC Power Jack Cable - K1G-3004100-H39 Replacement
 Best Buy: MoKo Case Fit MacBook Pro 13 2016-2020 M1 Chip Released A2289/A2251/A1989/A1706/A1708, Hard Shell Case Slim PC Protective Co
-Best Buy: NETWORK INTERFACE CARD
 Best Buy: NEW APC AP7821 PDU Metered Power Distribution Unit 1U 16A 208/230V 8 outlets. 1 Year Warranty
 Best Buy: NEW Cisco PWR-2821-51-AC-IP POE inline power supply for 2821
 Best Buy: NZXT ATX 3.1 1000 Watt 80 Plus Gold Fully Modular Low-Noise Power Supply -White - PA-0G2BW-US
@@ -559,7 +567,6 @@ Best Buy: New Dell N375E-00 TU938 JP931 375W Power Supply UP173
 Best Buy: New Dell Optiplex 1VCY4 4GVWP 6YWW7 KG1G0 C0G5T K650T USFF Power Supply 6FG9T
 Best Buy: New Dell Optiplex 3050 3060 3070 5060 7050 7060 7070 200W Power Supply H200EBS-00 8C0JV
 Best Buy: New Dell Optiplex 3050 5050 7050 240W Power Supply 5WNDJ DK87P 05WNDJ 22M8Y
-Best Buy: New Dell Optiplex 3080 5080 7080 SFF 200W Power Supply L200EBS-00 AC200EBS-01 HU200EBS-01 H200EBS-01
 Best Buy: New Dell Optiplex GX520 GX620 SFF 275W 24 PIN Power Supply N275P-00 H275P-00 N275P-01
 Best Buy: New Dell Optiplex KG1G0 M178R L200EU-00 PS-3201-9DA USFF Power Supply 6FG9T
 Best Buy: New Dell PowerEdge PowerVault YFG1C VT6G4 YFG1C 7NVX8 D263K N870P 330-4524 Server Power Supply 870W
@@ -690,6 +697,7 @@ Best Buy: ORSAIR RM1000e Fully Modular Low-Noise ATX Power Supply - ATX 3.0 & PC
 Best Buy: OmniSmart LCD 120V 50/60Hz 1500VA 810W Line-Interactive UPS, Tower, LCD display, USB port, Energy Star V2.0
 Best Buy: Orion 785D Silent Power Supply W/Silent 120mm Fan
 Best Buy: PCIE5.0 Graphics Card Power Supply Adapter Board,1 Pack ATX3.0 12VHPWR 600W 12+4 16P Male to 16P Female UP Angled 180 Degree GPU Power Connector(Black)
+Best Buy: PDU2G SWITCH 0U 5.7KW 208V 21C13 3C19
 Best Buy: PS-SPD-0500NPCWUS-W
 Best Buy: PS1100W (230V/115V)PLATINUM HS PSU
 Best Buy: Panamax M4320-PRO 20A BlueBOLT Power Conditioner
@@ -699,6 +707,7 @@ Best Buy: Power Supply 66 Watt AC V2 for C890 and C1100 series
 Best Buy: Power Supply Platinum 1200W
 Best Buy: Pyramid Compact Bench Power Supply 50A Variable Linear AC to DC Converter with Adjustable Voltage, Amp Gauge, Volt Meter & USB Port (PSV500)
 Best Buy: QNAP 250W Delta Power Supply
+Best Buy: QNAP 500W Unit for TVS-1271U-RP (SP-B01-500W-S-PSU)
 Best Buy: QNAP Power Supply (PWR-PSU-550W-DT01)
 Best Buy: RPLMNT BATT CART 130
 Best Buy: Rack PDU 2G Switched ZeroU
@@ -744,6 +753,7 @@ Best Buy: StarTech 10 ft Standard Computer Power Cord - NEMA5-15P to C13
 Best Buy: StarTech 12V DC 1.5A Universal Power Adapter
 Best Buy: StarTech 18in SATA Serial ATA Data and Power Combo Cable
 Best Buy: StarTech 1ft Computer Power Cord IEC320 EN 60320 C14 to NEMA 5-15R
+Best Buy: StarTech 2 Port Quad Monitor Dual-Link DVI USB KVM Switch w/ Audio
 Best Buy: StarTech 6.1" PCI Express Power Adapter Cable - (PCIEX68ADAP)
 Best Buy: StarTech Gigabit RJ45 Copper SFP Transceiver Module for HP J8177C (J8177CST)
 Best Buy: StarTech Replacement 12V DC Power Adapter - 12 Volts, 6.5 Amps
@@ -769,6 +779,7 @@ Best Buy: Supermicro 700W Redundant Switching Power Supply PWS-702A-1R for Relia
 Best Buy: Supermicro 740W 1U Platinum Redundant (PWS-741P-1R)
 Best Buy: Supermicro 750W 80Plus Platinum Redundant with PFC Pus (PWS-751P-1R)
 Best Buy: Supermicro 800W 4A Redundant Power Supplies with Pus (PWS-802A-1R)
+Best Buy: Supermicro PS 1200W 1U Redundant 80 PLUS (PWS-1K23A-1R)
 Best Buy: Supermicro PS 1U 1000W 80 Plus Titanium Redundant (PWS-1K04A-1R)
 Best Buy: Supermicro PS 1U 1600W 50-60Hz Redundant Power Supplies w Pus (PWS-1K66P-1R)
 Best Buy: Supermicro PWS-502-PQ Supermicro PWS-502-PQ 500W 80 Plus Bronze Power Supply with PFC
@@ -780,7 +791,6 @@ Best Buy: Supermicro Power Supply PWS-605P-1H 1U 600W Active PFC 80PLUS 24Pin Si
 Best Buy: Supermicro Power Supply PWS-653-2H 2U 650W Multi Output Power High Efficiency Retail
 Best Buy: Supermicro Power Supply PWS-702A-1R 700W High-efficiency Redundant PS w/ PFC For SuperServer 6025B-TR+V
 Best Buy: Supermicro Power Supply PWS-706P-1R 1U 700/750W Single Output Platinum 54.5mm Retail
-Best Buy: Supermicro Power Supply PWS-753-PQ PS2/ATX 750 Watts Multi-output PS with modular cable 80+ Gold Brown Box
 Best Buy: Supermicro Power Supply PWS-903-PQ PS/2 900W Multi-Output 80PLUS Gold Retail
 Best Buy: THERMALTAKE SMART SP-500AH2NKW ATX12V & EPS12V POWER SUPPLY ATX12V/EPS12V 120 V AC, 230 V AC INPUT VOLTAGE 3.3 V DC, 5 V
 Best Buy: THERMALTAKE SMART SP-700AH2NKW ATX12V & EPS12V POWER SUPPLY ATX12V/EPS12V 120 V AC, 230 V AC INPUT VOLTAGE 3.3 V DC, 5 V
@@ -815,10 +825,12 @@ Best Buy: Tripp Lite 600W Line Conditioner w/ AVR / Surge Protection 120V 5A 60H
 Best Buy: Tripp Lite Heavy-Duty Computer Power Cord, 14AWG 15A (NEMA 5-15P to IEC-320-C13) 12-ft.
 Best Buy: Tripp Lite P018-002-ABL Standard Power Cord
 Best Buy: Tripp Lite PDU Metered PDU 1U Rack-Mount Power Supply (PDUMH15AT)
+Best Buy: Tripp Lite PDU Single-Phase 120V Power Supply (PDUV15)
 Best Buy: Tripp Lite PDU Switched 208V-240V 30A C13 16 Outlet L6-30P Horizontal 2URM
 Best Buy: Tripp Lite Piggyback Power Cord, 13A, 16AWG
 Best Buy: Tripp Lite Power Strip Medical Hospital Grade UL1363A 6 Outlet 15A 7ft Cord
 Best Buy: Tripp Lite Protect It! STRIKER 7-Outlet Surge Suppressor
+Best Buy: Tripp Lite ProtectIT 7 Outlets 120V Surge Suppressor
 Best Buy: Tripp Lite RV750ULHW 750W DC-to-AC Power Inverter
 Best Buy: Tripp Lite SRCOOLNET2LX Remote Power Management Adapter SRCOOLNET2LX
 Best Buy: Tripp Lite Single-Phase ATS/Metered PDU 1U Rack-Mount Power Supply (PDUMH20HVAT)
@@ -832,7 +844,7 @@ Best Buy: Ubiquiti Networks Edgepower 150W DC-DC Modular Power Supply - (EP-54V-
 Best Buy: Uncaged Ergonomics Travel Charger Non Surge Cruise Approved Power Strip w/3 AC, 2 USB ports, 1 Fast Charging USB-C, 3ft Cable (WHITE)
 Best Buy: VAYALT 24V 50A 1200W DC Switching Power Supply, Universal Regulated Switching
 Best Buy: Waber-by-Tripp Lite 4-Outlet Industrial Power Strip, 6-ft. Cord, Locking Switch
-Best Buy: Wilson DC/DC 6 volt Power Supply - for amps (801105,801106,801201,801213,801306,804005,804006)
+Best Buy: Wilson DC/DC 6 volt Power Supply - For 470102F, 470108F, 470510F + legacy Wilson mobile boosters
 Best Buy: axGear 45W Power Adapter for MagSafe 2 II Macbook Air A1435 A1465 A1436 A1466
 Best Buy: axGear AC DC Power Adapter 5V 2A 4.0 x 1.7 Power Supply Adapter Charger
 Best Buy: axGear USB Type C Power Adapter 5V 3A Power Supply Adapter Charger USB C
