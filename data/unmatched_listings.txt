@@ -51,33 +51,9 @@ Best Buy: ASUS AP-750G 750W 80+ Gold Power Supply
 Best Buy: ASUS Tuff-Gaming 850-Watt ATX 3.0 Gold Power Supply - Black
 Best Buy: Acer 220W Power Supply for Veriton Models B430, B630, X2640, and More - PS-3221-9AB
 Best Buy: Acer 65W LCD Monitor AC Adapter Charger for G236HL, G246HL, G276HL Models - Brand New
-Best Buy: Acer Aspire Power Supply X3950 X5300 XC-705 220W Power Supply
-Best Buy: Acer Aspire X1440 X1701 X3900 Power Supply 220W
-Best Buy: Acer Aspire X3-710 XC-710 XC-780 220 Watt Power Supply - Reliable and Compatible
-Best Buy: Acer Aspire X4640 X6620G XC602 220W Power Supply
-Best Buy: Acer Aspire X5810 X5812 X5900 220W Power Supply
-Best Buy: Acer Aspire XC-115 XC-602 XC-703 XC-703G 220W Power Supply
-Best Buy: Acer Aspire XC-603 XC-603G XC-605 XC-605G 220W Power Supply
-Best Buy: Acer Aspire Z3100 Z3101 Z3730 Z3731 220W Power Supply
-Best Buy: Acer Aspire Z3750 Z5750 Z5760 220W Power Supply
-Best Buy: Acer Aspire Z3751 Z3761 Z5101 220W Power Supply
-Best Buy: Acer Delta DPS-220UB DPS-220ub a DPS-220UB-4A DPS-220UB-5A 220W Power Supply
-Best Buy: Acer EMachines EL1321 EL1333 EL1333G 220W Power Supply
-Best Buy: Acer Liteon 220W Power Supply PE-5221-02 PE-5221-02AB
-Best Buy: Acer Liteon 220W Power Supply PE-5221-08 PE-5221-08AF
-Best Buy: Acer Liteon PS-5221-06 220W Power Supply - Reliable and Efficient Replacement
-Best Buy: Acer Liteon PS-5221-9 PS-5221-9AB 220W Power Supply
 Best Buy: Acer S271HL S273HL 65W LCD Monitor AC Adapter Charger - Brand New Power Supply
-Best Buy: Acer Veriton 6620G 6630G 220W Power Supply
-Best Buy: Acer Veriton B630 220W Power Supply
-Best Buy: Acer Veriton X2611 X480 X498G Power Supply 220Watt
-Best Buy: Acer Veriton X2630 X2630G 220W Power Supply
-Best Buy: Acer Veriton X2631 X2631G 220W Power Supply
-Best Buy: Acer Veriton X2632 X2632G 220W Power Supply
 Best Buy: Acer Veriton X2660G X4660G 250W Power Supply - Reliable Performance & Efficiency
 Best Buy: Acer Veriton X4630 X4630G X4640G X6630G X6640G 220W Power Supply PS-3221-9AB FSP220-30FABA
-Best Buy: Acer Veriton X6610 X6610G X6618G 220W Power Supply
-Best Buy: Acer Veriton Z410G Z411G Z430G Z431G 220W Power Supply
 Best Buy: Allied Telesis DRB Series Single Output Industrial DIN Rail Power Supply
 Best Buy: Allied Telesis DRB Series Single Output Industrial DIN Rail Power Supply
 Best Buy: American Power Conversion AP8641 Pdu2G Switch 0U 30A 200-208V 21C13 3C19
@@ -286,7 +262,6 @@ Best Buy: EVGA SuperNOVA 850 G5 Power Supply
 Best Buy: EXP GDC FLEX(1U) to SFX Bracket SFX to FLEX Adapter Holder for TH3P4G3 Thunderbolt-Compatible GPU Do
 Best Buy: Eaton 1000VA UPS Battery Backup - (9PX1000RT)
 Best Buy: Eaton 5S UPS
-Best Buy: Eaton 5SC UPS
 Best Buy: Eaton Epdu,1u,ba L21-3-p 12/5-15r
 Best Buy: Eaton ePDU Metered 8-Outlet PDU
 Best Buy: Elite Premium Type 4 Individually Sleeved 2X 8-Pin to PCIe 12V-2x6 600W PSU Cable – Triple-Mesh Paracord
@@ -307,11 +282,6 @@ Best Buy: G-Shape Smart Wake-Up Light Alarm Clock with Bluetooth Speaker & Wirel
 Best Buy: G2 PDU ENV 3 TEMP AND 1 HUMID SENSOR
 Best Buy: GPU VGA PCIe 8 Pin U Turn 180 Degree Angle Connector Power Adapter Board for Desktop Graphics Card-Standard Type 2 Pack-re
 Best Buy: GSP12001000 – 12V DC 10A Regulated Power Supply
-Best Buy: Gateway One ZX4350 ZX4351 ZX4931 ZX4951 ZX6951 ZX6961 Power Supply 220W
-Best Buy: Gateway SX2370 SX2855 SX2885 220W Power Supply
-Best Buy: Gateway SX2860 SX3200 220W Power Supply
-Best Buy: Gateway ZX4930 ZX4950 ZX6960 220W Power Supply
-Best Buy: Genuine Acer 220 Watt Power Supply for Aspire, Veriton, and eMachines - Reliable Performance
 Best Buy: Genuine Asus GL552 Series Laptop Battery - 48Wh, 15V, Black
 Best Buy: Genuine Dell 200W Power Supply for Optiplex 780, 790, 990, 7010, 9010, 9020 USFF Models
 Best Buy: Genuine Dell 305W Power Supply for Dimension and Optiplex Models - L305P-03
@@ -325,7 +295,6 @@ Best Buy: Genuine Dell Optiplex 760 780 960 255W Power Supply - Model L255P-01
 Best Buy: Genuine Dell TFX 250W Power Supply for Select Dell and HP Models - Part Numbers 0375CN, 375CN, 3MV8H & More
 Best Buy: Genuine Dell XPS 15 9550 Laptop Battery - 84Wh, 6 Cells, Black
 Best Buy: Genuine Fujitsu Sanken 60W AC Adapter Charger for Scanners - 24V 2.65A with 5.5mm Connector
-Best Buy: Genuine Gateway SX2300 SX2310 SX2311 SX2800 SX2801 220W Power Supply
 Best Buy: Genuine HP 200W Internal Power Supply for 600 G2, 705 G3, and 800 G2 Models
 Best Buy: Genuine HP 611481-001 611482-001 613762-001 D10-240P1A 240W SFF Power Supply 508152-001
 Best Buy: Genuine HP Pavilion 590 Desktop 180W Power Supply - Model L08261-002
@@ -494,7 +463,6 @@ Best Buy: Lian Li RS 1200W Rotational Shift Fully Modular ATX Power Supply (W/ U
 Best Buy: Lian Li RS 1200W Rotational Shift Fully Modular ATX Power Supply (W/ USB Fan Hub) 90° AC Inlet, Cybenetics Platinum, 80+ Gold, ATX 3.1, PCIe 5.1, 12V-2×6 Cable, White
 Best Buy: Lian-Li AC LANCOOL II-1X Vertical GPU kit for LANCOOL II-X and LANCOOL II-W
 Best Buy: Lian-Li Cable PW8-1W 8-pin(6+2) SILICONE/TPE Addressable RGB VGA power cable Retail
-Best Buy: Liteon PS522106 220W Computer Power Supply for Acer eMachines and Gateway Systems
 Best Buy: MAG A1000GL PCIE5 WHITE, USA, 1000W, Fully-Modular, 80 Plus Gold, Standard ++ noise rating power supply, 10-year warranty
 Best Buy: MEDICAL GRADE BDL W/-PWR UNIT / REM / BATT
 Best Buy: MONTECH BETA 2 550W Power Supply, ATX 3.1 Ready, 80+ Bronze Certified, DC-to-DC Stability, Industrial Japanese Main Capacitor, Full Protection Suite (BETA2550W)
@@ -514,27 +482,9 @@ Best Buy: Netgear APS600Wv2 APS600Wv2 600W Power Supply (APS600W200NES)
 Best Buy: New ASUS K53E K53S K53SD K53SV K54L K54LY DC Jack Power Charging Port
 Best Buy: New ASUS N75E N75S N75F N75L N75SL N75SF DC Jack Power Charging Port
 Best Buy: New Acer Aspire F5-571G F5-571T F5-571TG F5-572G DC Jack Cable 45W
-Best Buy: New Acer Aspire X1420 X1420G X1920 X3400G Z3101 Computer Power Supply 220W
-Best Buy: New Acer Aspire X1700 X1200 X1301 X1400 X1800 Computer Power Supply 220W
-Best Buy: New Acer Aspire X1900 X3100 X3200 X3300 X3400 X3812 Computer Power Supply 220W
-Best Buy: New Acer Aspire X2611 X2630 X2631 X2632 X4620G Computer Power Supply 220W DC.2201B.003
-Best Buy: New Acer Aspire X3-710 XC-710 XC-780 Computer Power Supply 220 Watt DC.2201B.00F
-Best Buy: New Acer Aspire X3-710 XC-710 XC-780 Computer Power Supply 220 Watt PS-5221-16A3
-Best Buy: New Acer Aspire X3910 X3950 Computer Power Supply 220W
-Best Buy: New Acer Aspire XC-105 XC-115 XC-603 XC-605 XC-703 Computer Power Supply 220W DC.2201B.003
-Best Buy: New Acer Aspire XC-705 XC-780 XC100 XC600 XC602 Computer Power Supply 220W DC.2201B.003
-Best Buy: New Acer Aspire Z3730 Z3731 Z3751 Z3761 Z5101 Computer Power Supply 220W
-Best Buy: New Acer Aspire Z5751 Z5760 Z5761 X3810 X5810 Computer Power Supply 220W
-Best Buy: New Acer D220R003L DC.2201B.003 Computer Power Supply 220W SFF DC2201B003
-Best Buy: New Acer Gateway SX2840 SX2841 SX2850 SX2851 Computer Power Supply 220W
-Best Buy: New Acer PY.22009.009 DPS-220U B-3A Computer Power Supply 220W SFF PY22009009
-Best Buy: New Acer Veriton 3500 3500G X275 X480G Z3100 Computer Power Supply 220W
-Best Buy: New Acer Veriton B430 X2120 X2120G X4110G Computer Power Supply 220W DC.2201B.00F
 Best Buy: New Asus A540L A540U A540UP A540Y X540YA E502S DC Jack
 Best Buy: New Asus K46 K46C K46CA K46CB US English Keyboard MP-12F33US-920 0KNB0-4104US00 AEKJCU00010
 Best Buy: New Asus K72 K72DR K72F K72JK K72JR X72 X7A PRO7A LCD Cable 14G140260420
-Best Buy: New Chicony CPB09-D220E Computer Power Supply 220 Watt Acer eMachines Gateway
-Best Buy: New Chicony CPB09-D220R Computer Power Supply 220W Acer eMachines Gateway
 Best Buy: New Compatible Asus GL752 GL752V GL752VW GL752VWM AC Adapter Charger ADP-180MB F 180W
 Best Buy: New Dell 0UP173 L375E-01 PS-6371-2DFS-LF 375W Power Supply UP173
 Best Buy: New Dell Inspiron 15 5547 SATA Hard Drive Connector With Cable 0T55XP T55XP DC02001X200
@@ -549,22 +499,7 @@ Best Buy: New Dell PowerEdge PowerVault YFG1C VT6G4 YFG1C 7NVX8 D263K N870P 330-
 Best Buy: New Dell Poweredge R630 R730 200-240V 80+ Titanium 750W Power Supply D750E-S7 KNHJV 0KNHJV
 Best Buy: New Dell Precision 9100 9150 9200 T3400 Series 375W Power Supply L375P-00 WM283 PH344 KH624 PS-6371-1DF2-LF
 Best Buy: New Dell Rugged Latitude 5420 5424 5490 5491 5495 EDP 14" FHD LCD Widescreen Matte V8HK9 NP5R3 B140HAN02 .6
-Best Buy: New Delta dps 220ub a Computer Power Supply 220W For Acer eMachines Gateway
 Best Buy: New Genuine ACBEL PC6038 PC7068 Power Supply 250W TFX0220D5WA TFX0220D5WB
-Best Buy: New Genuine Acer Aspire X1200 X1300 X1301 X1400 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X1420 X1420G X1430 X1430G Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X1700 X1800 X3100 X3200 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X1900 X1920 X1935 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X3300 X3400 X3400G Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X3450 X3470 X3475 X3960 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X3810 X3812 X3910 X3995 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire X3990 XC-105 XC100 XC600 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire Z3760 X1470 X1930 X3-100 Computer Power Supply 220W
-Best Buy: New Genuine Acer Aspire Z5101 Z5751 Z5761 Computer Power Supply 220W
-Best Buy: New Genuine Acer Veriton X2610 X2610G X2611G Computer Power Supply 220W
-Best Buy: New Genuine Acer Veriton X270 X275 X480G X2110 Computer Power Supply 220W
-Best Buy: New Genuine Acer Veriton X4610G X4620G X490G X498G Computer Power Supply 220W
-Best Buy: New Genuine Acer Veriton X4618G X4620G Z430G Computer Power Supply 220W
 Best Buy: New Genuine Asus F541UA R541UA R541UJ R541UV Battery 36Wh
 Best Buy: New Genuine Asus Power DC Jack Port G71SX G72GX G73SW G74 G74S G74SX G74SX G75VW
 Best Buy: New Genuine Asus ROG Zephyrus Duo 15 GX550LXS AC Adapter Charger 230W
@@ -616,10 +551,6 @@ Best Buy: New Genuine Dell W208D W209D W210D X3KJ8 XW604 XW605 Power Supply 250W
 Best Buy: New Genuine Dell XK215 XK376 WU133 AC305AM-00 F30FP-00 Power Supply 305W L305P-01
 Best Buy: New Genuine Dell XW784 YX299 YX301 YX302 YX303 Power Supply 250W TFX0220D5WA
 Best Buy: New Genuine Delta DPS-250AB-28 B DPS-250AB-35A DPS-250AB-73 Power Supply 250W TFX0220D5WA
-Best Buy: New Genuine Gateway SX2100 SX2110 SX2110G Computer Power Supply 220W
-Best Buy: New Genuine Gateway SX2185 SX2380 SX2865 SX2870 Computer Power Supply 220W
-Best Buy: New Genuine Gateway SX2300 SX2310 SX2311 SX2800 SX2801 Power Supply 220W
-Best Buy: New Genuine Gateway SX2802 SX2803 SX2840 SX2841 SX2850 SX2851 Power Supply 220W
 Best Buy: New Genuine HIPRO HP-D2506A0 Power Supply 250W TFX0220D5WA
 Best Buy: New Genuine HP 504966-001 Power Supply 250W TFX0220D5WA
 Best Buy: New Genuine HP Pavilion s5110la s5112f s5120f s5120kr s5120la Power Supply 250W TFX0220D5WA 504966-001
@@ -640,11 +571,6 @@ Best Buy: New Genuine Lenovo ThinkCentre M80 M81 M90 M91 M91E M91P 240W Power Su
 Best Buy: New Genuine Lenovo ThinkCentre M92 M93p ThinkStation E31 240W Power Supply 54Y8901
 Best Buy: New Genuine Liteon PS-5251-03 PS-5251-5 PS-5251-08D PS-5251-11DA Power Supply 250W TFX0220D5WA
 Best Buy: New Genuine White Apple iPad 5 Air USB Flex Connector 821-1716-A-WHT
-Best Buy: New Genuine eMachines EL1321 EL1333 EL1333G Computer Power Supply 220W
-Best Buy: New Genuine eMachines EL1352 EL1352G EL1360 Computer Power Supply 220W
-Best Buy: New Genuine eMachines EL1358 EL1358G EL1833 EL1850 EL1850G Power Supply 220W
-Best Buy: New Genuine eMachines EL1852 EL1852G EL1870 Computer Power Supply 220W
-Best Buy: New Genuine eMachines L1200 L1210 L1320 L1700 Computer Power Supply 220W
 Best Buy: New Geuine Dell Optiplex N249M FR597 WU123 T164M POWER SUPPLY 255W L255P-01
 Best Buy: New Geuine Dell Optiplex PS-5261-3DF-LF Power Supply 255W L255P-01
 Best Buy: New HP 633195-001 Bestec FH-ZD221MGR PC Power Supply 220W
@@ -658,11 +584,6 @@ Best Buy: New HP Pavilion Envy TouchSmart DC Power Jack Cable 808155-011 808155-
 Best Buy: New HP Z420 Workstation Power Supply 600W DPS-600UB A 623193-001 632911-001
 Best Buy: New Hydronaut Thermal Grease - 3ml
 Best Buy: New Lenovo Ideapad G400S G405S G500S G505S DC Jack Cable DC30100NX00 DC30100PC00
-Best Buy: New Liteon PS-5221-06 Computer Power Supply 220 Watt Acer eMachines Gateway SFF
-Best Buy: New Liteon PS-5221-06A1 SFF Computer Power Supply 220W Acer eMachines Gateway
-Best Buy: New Liteon PS-5221-06A2 SFF Computer Power Supply 220W Acer eMachines Gateway
-Best Buy: New Liteon PS-5221-09 Computer Power Supply 220 Watt Acer eMachines Gateway SFF
-Best Buy: New Liteon PS-5221-9 AB Computer Power Supply 220W Acer eMachines Gateway SFF
 Best Buy: New Toshiba P300 P300D P305 P305D A300 U300 DC Power Jack Cable Harness A000039680
 Best Buy: New iMac 21.5" A1418 Late 2012 Early 2013 Mid 2014 2015 Power Supply 185W 661-6700 661-7111 661-7512 APA007 ADP-185BF
 Best Buy: OEM 135W Power Supply ADP-135KB for Acer Nitro 5 AN515-53-55G9 AN515-53-52FA
@@ -815,12 +736,6 @@ Best Buy: axGear 45W Power Adapter for MagSafe 2 II Macbook Air A1435 A1465 A143
 Best Buy: axGear AC DC Power Adapter 5V 2A 4.0 x 1.7 Power Supply Adapter Charger
 Best Buy: axGear USB Type C Power Adapter 5V 3A Power Supply Adapter Charger USB C
 Best Buy: be quiet! Power Zone 1200W Power Supply, 80 Plus® Platinum and Cybenetics Platinum, semi-Passive Zero-RPM Cooling, Pure Wings 3 140mm Fan, 90° Angled 12V-2x6 Connector, PCIe 5.1/AT
-Best Buy: eMachines EL1200 EL1210 EL1300 EL1300G 220W Power Supply
-Best Buy: eMachines EL1301 EL1320 EL1330 EL1330G 220W Power Supply
-Best Buy: eMachines EL1331 EL1331G EL1332 EL1332G 220W Power Supply
-Best Buy: eMachines EL1350 EL1350G EL1600 220W Power Supply
-Best Buy: eMachines EL1700 EL1830 EL1832 220W Power Supply
-Best Buy: eMachines ET1352 ET1352G 220W Power Supply
 Best Buy: iFi iPower Low Noise DC Power Supply 12V
 Vuugo: ASUS Pro WS 2200W Platinum Workstation Fully Modular Power Supply - 80 PLUS Platinum Certified - ATX 3.1 - Dual-Ball Fan Bearings - 4x PCIe 5.1 12V-2x6 Connectors - 4x PCIe 6+2-pin Connectors (ASUS-PRO-WS-2200P)
 Vuugo: COUGAR GX-S550 550W Compact Power Supply - 80PLUS Gold Certified - ATX12V - 2x 6+2-Pin PCI-E Connectors - DC to DC Technology (31GS055.0004P)
