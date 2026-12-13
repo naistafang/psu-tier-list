@@ -58,6 +58,7 @@ Best Buy: Acer Veriton X4630 X4630G X4640G X6630G X6640G 220W Power Supply PS-32
 Best Buy: Allied Telesis DRB Series Single Output Industrial DIN Rail Power Supply
 Best Buy: Allied Telesis DRB Series Single Output Industrial DIN Rail Power Supply
 Best Buy: American Power Conversion AP8641 Pdu2G Switch 0U 30A 200-208V 21C13 3C19
+Best Buy: American Power Conversion Dry Contact I-o Smartslot Card
 Best Buy: Antec 650W 80+ Bronze Non-Modular ATX Power Supply - Black
 Best Buy: Antec CSK750DC 750W Non Modular 80 Plus Bronzen Power Supply
 Best Buy: Apexgaming A-650 650 Watt 80 PLUS BRONZE Power Supply
@@ -138,6 +139,7 @@ Best Buy: Blue Sea System 4100 Toggle Guard
 Best Buy: Buffalo Replacement Power Supply (OP-PU-10R2UWR)
 Best Buy: Buy Dell OPTIPLEX 3020 7020 9020 PRECISION T1700 290W Power Supply - Brand New L290EM-01
 Best Buy: C2G 4ft 16 AWG Universal Power Cord (NEMA 5-15P to IEC320C13)
+Best Buy: CISCO CABINET JUMPER POWER CORD 250 VAC 16A C20-C19 CONNECTORS9F CAB-C19-CBN
 Best Buy: CISCO SYSTEMS 770W AC HOT-PLUG POWER SUPPLY FOR 1U C-SERIES RACK SERVER UCSC-PSU1-770W
 Best Buy: CM 550W ELITE V2 POWER SUPPLY
 Best Buy: COOLMAX ZX Series ZX-700 700W ATX12V v2.2 / EPS12V v2.91 SLI Ready CrossFire Ready 80 PLUS Certified Active PFC Power Supply
@@ -254,10 +256,12 @@ Best Buy: Delta Electronics 250W Switching Power Supply DPS-250AB-81 A - Reliabl
 Best Buy: Delta Electronics 500W Switching Power Supply Module DPS-500AB-9 A for Servers
 Best Buy: EPower 600W ATX12V 2.3 Single 120mm Cooling Fan (EP-600PM)
 Best Buy: EPower OP-FLEX-300W1 TOPOWER 300W FLEX POWER SUPPLY With -5V (TOP-FLEX-300W1)
+Best Buy: EVGA 1000 GQ Power Supply
 Best Buy: EVGA SuperNOVA 650 G5 Power Supply
 Best Buy: EXP GDC FLEX(1U) to SFX Bracket SFX to FLEX Adapter Holder for TH3P4G3 Thunderbolt-Compatible GPU Do
 Best Buy: Eaton 1000VA UPS Battery Backup - (9PX1000RT)
 Best Buy: Eaton 5S UPS
+Best Buy: Eaton 5SC UPS
 Best Buy: Eaton Epdu,1u,ba L21-3-p 12/5-15r
 Best Buy: Eaton ePDU Metered 8-Outlet PDU
 Best Buy: Elite Premium Type 4 Individually Sleeved 2X 8-Pin to PCIe 12V-2x6 600W PSU Cable – Triple-Mesh Paracord
@@ -654,7 +658,6 @@ Best Buy: StarTech Replacement 12V DC Power Adapter - 12 Volts, 6.5 Amps
 Best Buy: StarTech Replacement 5V DC Power Adapter - 5 Volts, 2 Amps
 Best Buy: StarTech Spare 5V DC Power Adapter for SV231USB & SV431USB
 Best Buy: StarTech TX3 Fan Power Splitter Cable
-Best Buy: Step Up Converter Aluminum Case Power Supply Module
 Best Buy: Supermicro 1U 1000W Redundant Power Supplies with Pus (PWS-1K05A-1R)
 Best Buy: Supermicro 1U 1000W Redundant Titanium Level 96% with Pus (PWS-1K03A-1R)
 Best Buy: Supermicro 1U 1600W CRPS DC48V Input Redundant (PWS-1K60D-1R)
