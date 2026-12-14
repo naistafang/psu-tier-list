@@ -9,6 +9,7 @@ Best Buy: 2 Pack European Travel Plug Adapter, VYLEE International Travel Adapte
 Best Buy: 2 Pack Smart Plug WiFi Plugs Work with Alexa & Google Assistant, Smart Outlet with Timer & Group Controller
 Best Buy: 3 Pin Fan to Power Supply Adapter Cable
 Best Buy: 310W Power Supply for iMac 27" (2009-2011) - Apple Delta ADP-310AF B - Model 661-5468 614-0446
+Best Buy: 4-Port DC Power Adaptor 12V / 5A cUL Listed
 Best Buy: 6-Outlet Surge Protector with 3 ft. Power Cord
 Best Buy: 65W AC adapter charger cord for Acer Aspire 4240 4315 5100-4575
 Best Buy: 65W AC adapter charger cord for Acer Aspire 4310G 4830T 9300-3555
@@ -82,6 +83,7 @@ Best Buy: BLUE SEA 8033 LED AMBER 11-64IN 12VDC
 Best Buy: BLUE SEA 8371 PANEL WATERPROOF CB 12VDC 8 POS
 Best Buy: BLUE SEA SYSTEM 2716 Cover for Busbar 2302 - 130 Amperes
 Best Buy: BLUE SEA SYSTEM 8297 Contura Actuator-Gray-One Lens
+Best Buy: Backplate for Intel 115X,CPU Heatsink Bracket Backplane Backplate Back Sheet Iron Plate for Intel
 Best Buy: Battery Doctor 20530 On & off LED Illuminated 20-Amp Orange Rocker for 20 x 34.5 mm. Slot
 Best Buy: Battery Doctor 20531 On & off Illuminated 20-Amp Amber Rocker for 12 x 30 mm. Slot
 Best Buy: Battery Doctor 20532 On & off Illuminated 20-Amp Red Rocker for 12 x 30 mm. Slot
@@ -125,6 +127,7 @@ Best Buy: Blue Sea 8027 AC Main +6 Position Breaker Panel (White Switches)
 Best Buy: Blue Sea 8034 Green LED Indicator Light
 Best Buy: Blue Sea 8039 DC Panel Extended 120 Label Set
 Best Buy: Blue Sea 8066 Red LED Indicator Light
+Best Buy: Blue Sea 8088 3 Position DC C-Series Panel - Blank
 Best Buy: Blue Sea 8134 Green LED Indicator Light
 Best Buy: Blue Sea 8166 Red LED Indicator Light
 Best Buy: Blue Sea 8167 Amber LED Indicator Light
@@ -142,12 +145,13 @@ Best Buy: C2G 4ft 16 AWG Universal Power Cord (NEMA 5-15P to IEC320C13)
 Best Buy: CISCO CABINET JUMPER POWER CORD 250 VAC 16A C20-C19 CONNECTORS9F CAB-C19-CBN
 Best Buy: CISCO SYSTEMS 770W AC HOT-PLUG POWER SUPPLY FOR 1U C-SERIES RACK SERVER UCSC-PSU1-770W
 Best Buy: CM 550W ELITE V2 POWER SUPPLY
+Best Buy: COOLMAX V-500 500W ATX12V Power Supply
+Best Buy: COOLMAX ZU-1000B 1000W 80 PLUS BRONZE Certified Modular Active PFC Power Supply
 Best Buy: COOLMAX ZX Series ZX-700 700W ATX12V v2.2 / EPS12V v2.91 SLI Ready CrossFire Ready 80 PLUS Certified Active PFC Power Supply
 Best Buy: COOLMAX ZX Series ZX-700 700W ATX12V v2.2 / EPS12V v2.91 SLI Ready CrossFire Ready 80 PLUS Certified Active PFC Power Supply
 Best Buy: CX650F RGB, 650 WATT, 80 PLUS BRONZE
 Best Buy: CYBERPOWER METERED PDU 120V 30A L5-30P 0U (PDU30MVT24F)
 Best Buy: Charge two devices at once with the DLP2607Q/37 67.5W USB-C and USB-A wall charger. Featuring fast charging technology, a compact foldable design, and universal compatibility with
-Best Buy: Cisco 1100W Power Supply (PWRC11100WACP)
 Best Buy: Cisco 400W Power Supply (FPR3K-PWR-AC-400)
 Best Buy: Cisco 650W Power Supply (PWR-CC1-650WDC)
 Best Buy: Cisco Power Module (PWR-IE170W-PC-AC=)
@@ -155,7 +159,6 @@ Best Buy: Cisco Power Module - 110 V Ac, 220 V Ac
 Best Buy: Cisco Power Supply
 Best Buy: Cisco Power Supply
 Best Buy: Cisco Power Supply
-Best Buy: Cisco Power Supply (PWRC5125WAC)
 Best Buy: Cisco UCSC-PSU1-770W AC Hot-plug Power Supply for 1u C-series Rack Server - 770 watt
 Best Buy: Cooler Master V Platinum 1600W V2 ATX 3.1 Full Modular PSU, 80+ Platinum, Dual 90° 12V-2x6 For Dual RTX 4000 Support , Purple Anodic-Coated Heat Sink, Mobius Fan
 Best Buy: CoolerMaster Power Supply MPY-7501-SFHAGV-US V SFX Gold 750 80+GoldFull Modular Retail
@@ -418,6 +421,7 @@ Best Buy: Inverter, 1000W, 12V, Pure Sine Wave
 Best Buy: JR Products (12591-5) Black/Sliver 12V On/Off Switch, (Pack of 5)
 Best Buy: JR Products 12005 White Single SPST On-Off Switch with Bezel
 Best Buy: JR Products 12015 White Double SPST On-Off Switch with Bezel
+Best Buy: JR Products 12025 White Triple SPST On-Off Switch with Bezel
 Best Buy: JR Products 12135 Brown Single SPST On-Off Switch with Bezel
 Best Buy: JR Products 12145 Brown Double SPST On-Off Switch with Bezel
 Best Buy: JR Products 12155 Brown Triple SPST On-Off Switch with Bezel
