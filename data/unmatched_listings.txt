@@ -3,7 +3,6 @@ Best Buy: 12V 30A 360W Power Supply AC 110V/220V to DC 12V Universal Regulated S
 Best Buy: 19V 3.42A 65W AC adapter charger for Asus U50 U52F U53F U56E
 Best Buy: 19V 3.42A 65W AC adapter charger for Asus U80 U81A U82U
 Best Buy: 19V 90W Ac Dc Adapter for 18 19 20 21 32 HP Pavilion 20 23 OMEN Gaming All-in-One Desktop Computer PC Monitor Elitebook 8460p 8470P 8440P 8760p 8460w 8770w 2760p 2170p Power Supply
-Best Buy: 1KW AC CONFIG 5 POWER SUPPLY
 Best Buy: 1x 6 Pin to 2x Molex 4pin PCI-E Video Card Power Adapter
 Best Buy: 2 Pack European Travel Plug Adapter, VYLEE International Travel Adapter with 2 Outlets 4 USB Ports(2 USB C), 6 in 1 Type C Travel Essentials Charger for US to Most of Europe EU Ita
 Best Buy: 2 Pack Smart Plug WiFi Plugs Work with Alexa & Google Assistant, Smart Outlet with Timer & Group Controller
@@ -19,22 +18,17 @@ Best Buy: 65W AC adapter charger cord for Acer Aspire R7-572 R7-572G R7-371T-74U
 Best Buy: 65W LAPTOP POWER ADAPTER
 Best Buy: 6OUTLET POWER STRIP RIGHT ANGLE
 Best Buy: 6ft Heavy Duty Pwr Ext Cord
-Best Buy: 750W N1
 Best Buy: 800W FS 48VDC HT PLUG LH POWER
-Best Buy: 850W GQ Power Supply
 Best Buy: 8Pin PCI Express Male To Dual LP4 4Pin Molex IDE Power Cable Adapter
 Best Buy: 9PX 1.5K RT EBM
 Best Buy: 9PX 1500 120V RT W/NMC 5-15P
 Best Buy: 9PX 1500 RT LV
 Best Buy: 9PX 700 120V RT 5-15P 8OUT
-Best Buy: 9PXM 4KVA SPLIT-PHASE POWER MODULE
 Best Buy: ACER 250W Power Supply with 6-Pin Connector - Model PA-2251-2AB, PA-2251-2, FSP250-20TGPAA
 Best Buy: ALITOVE DC 12V 20A 240W Power Supply Transformer Switch AC 110V/220V to DC 12V 20amp Switching Adapter Converter Drive..
 Best Buy: AMERICAN POWER CONVERSION APC Symmetra LX Intelligence Module SYMIM5
 Best Buy: APC - Backplate Kit
-Best Buy: APC - SYPD11 Power Backplate
 Best Buy: APC 10A Power Cord Kit Locking C13 to C14 0.6m (AP8702S-NA)
-Best Buy: APC 750VA 600W 120V Corded Electric Rackmount Convertible Black Power Supplie (SMX750CNC)
 Best Buy: APC 8-Outlets 2.2kVA PDU
 Best Buy: APC AP8716R Standard Power Cord
 Best Buy: APC AP9567 BASIC 100V,120V 15A 10 FT RACK PDU, BASIC, ZERO U, 15A, 100/120V, (14) 5-15
@@ -43,7 +37,6 @@ Best Buy: APC BY SCHNEIDER ELECTRIC RM PDU BASIC 1U 208V 16A-12 C13 RCPTLS AP956
 Best Buy: APC Back-UPS RS BR1500GI 1500VA Tower UPS
 Best Buy: APC Metered Rack AP8881 42-Outlets 11kW PDU
 Best Buy: APC Power Cord C19 to L6-30P 2.4m (AP9896)
-Best Buy: APC Power Cord Kit (6 Each) Locking 1.2m C19 to C20 (AP8714S)
 Best Buy: APC Power Cord Kit (6 Each) Locking C13 to C14 1.8m (AP8706S-NA)
 Best Buy: APC Power Cord Kit (6 ea), Locking, C13 to C14, 1.2m, North America
 Best Buy: APC SMART-UPS ON-LINE 2700 WATTS /3000 VA INPUT 208V /OUTPUT 208V INTERFACE PORT RJ-45 SERIAL SMARTSLOT USB EXTENDED RUN
@@ -52,7 +45,6 @@ Best Buy: APC Service/Support - 1 Year Extended Warranty - Service
 Best Buy: APC Smart-UPS 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS C 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS X 2200VA Rack/Tower LCD 200-240V
-Best Buy: APC Standard Power Cord
 Best Buy: APC UP BX 1350VA 10 Outlets AVR interface Back UPS Pro (BX1350M)
 Best Buy: APC by Schneider Electric Replacement Battery Cartridge #163 APCRBC163
 Best Buy: APC by Schneider Electric Smart-UPS 750VA LCD 120V with SmartConnect
@@ -67,7 +59,6 @@ Best Buy: Acer Veriton X4630 X4630G X4640G X6630G X6640G 220W Power Supply PS-32
 Best Buy: Allied Telesis DRB Series Single Output Industrial DIN Rail Power Supply
 Best Buy: Allied Telesis DRB Series Single Output Industrial DIN Rail Power Supply
 Best Buy: American Power Conversion AP8641 Pdu2G Switch 0U 30A 200-208V 21C13 3C19
-Best Buy: American Power Conversion Dry Contact I-o Smartslot Card
 Best Buy: Antec 650W 80+ Bronze Non-Modular ATX Power Supply - Black
 Best Buy: Antec CSK750DC 750W Non Modular 80 Plus Bronzen Power Supply
 Best Buy: Apexgaming A-650 650 Watt 80 PLUS BRONZE Power Supply
@@ -77,9 +68,7 @@ Best Buy: Apple iMac A1312 Power Supply 310W 661-5310 661-5468 661-5972
 Best Buy: Apple iMac A1312 Power Supply 310W ADP-310AF B PA-2311-02A
 Best Buy: Apple iMac A1418 185W Power Supply for 2012-2015 Models - ADP-185BF
 Best Buy: Aruba 6400 6400 3000W Power Supply With C20 Inlet Adapter (R0X36AABA)
-Best Buy: Aruba Power Supply (JW657A)
 Best Buy: Aruba Power Supply (R3T90A)
-Best Buy: Aruba Proprietary Power Supply
 Best Buy: Aruba Proprietary Power Supply (JL087AABA)
 Best Buy: Aruba X372 54VDC 1600W 110-240VAC Power Supply JL670A#ABA
 Best Buy: Asus 65W Universal Mini Multi-tip Adapter (4/4.5/5.5 PHI) 90XB013N-MPW000
@@ -150,10 +139,10 @@ Best Buy: Blue Sea 9228 Analog Meter Shunt 50A/50mV
 Best Buy: Blue Sea System 1002 CableClam 0.825
 Best Buy: Blue Sea System 4005 Standard Cable Caps - Red/Black
 Best Buy: Blue Sea System 4100 Toggle Guard
+Best Buy: Buffalo Americas Plug-in Modular Power Supply - (OP-PU-10R2UWR)
 Best Buy: Buffalo Replacement Power Supply (OP-PU-10R2UWR)
 Best Buy: Buy Dell OPTIPLEX 3020 7020 9020 PRECISION T1700 290W Power Supply - Brand New L290EM-01
 Best Buy: C2G 4ft 16 AWG Universal Power Cord (NEMA 5-15P to IEC320C13)
-Best Buy: C2G 5ft 16 AWG Universal Power Cord (NEMA 5-15P to IEC320C13)
 Best Buy: CISCO CABINET JUMPER POWER CORD 250 VAC 16A C20-C19 CONNECTORS9F CAB-C19-CBN
 Best Buy: CISCO SYSTEMS 770W AC HOT-PLUG POWER SUPPLY FOR 1U C-SERIES RACK SERVER UCSC-PSU1-770W
 Best Buy: CM 550W ELITE V2 POWER SUPPLY
@@ -172,10 +161,8 @@ Best Buy: Cisco Power Module - 110 V Ac, 220 V Ac
 Best Buy: Cisco Power Supply
 Best Buy: Cisco Power Supply
 Best Buy: Cisco Power Supply
-Best Buy: Cisco Standard Power Cord
 Best Buy: Cisco UCSC-PSU1-770W AC Hot-plug Power Supply for 1u C-series Rack Server - 770 watt
 Best Buy: Cooler Master V Platinum 1600W V2 ATX 3.1 Full Modular PSU, 80+ Platinum, Dual 90° 12V-2x6 For Dual RTX 4000 Support , Purple Anodic-Coated Heat Sink, Mobius Fan
-Best Buy: CoolerMaster Power Supply MPY-7501-SFHAGV-US V SFX Gold 750 80+GoldFull Modular Retail
 Best Buy: CoolerMaster Power Supply MPY-8501-SFHAGV-US V SFX Gold 850 80+GoldFull Modular Retail
 Best Buy: Coolmax ZX-500 500W 80Plus ATX12V/EPS12V, 140mm fan, SLI ready Power Supply_Black color
 Best Buy: Coolmax ZX-500 ATX12V & EPS12V Power Supply (14504)
@@ -186,7 +173,6 @@ Best Buy: Cougar GX-S550 Compact Power Supply - 80 PLUS Gold
 Best Buy: Cougar POLAR X2 1050 - PSU
 Best Buy: CyberPower Battery Kit
 Best Buy: CyberPower OL1500RTXL2UN 1.5KVA Online UPS 2U sine wave LCD 100-125V RMCARD205 RT 3YR WTY
-Best Buy: CyberPower Professional P3WU 3-Outlet Surge Suppressor/Protector
 Best Buy: CyberPower UPS Battery Pack
 Best Buy: Cyberpower Systems 1050W Non-Modular Power Supply - (PR1500LCDN)
 Best Buy: Cyberpower Systems Non-Modular Power Supply - (BP72V60ART2U)
@@ -218,6 +204,7 @@ Best Buy: Dell OptiPlex 7460 AIO 155W Power Supply - Model YD8RH, Brand New, Rel
 Best Buy: Dell OptiPlex 760 960 MT 305W Power Supply Unit - Model 0WU133, Brand New
 Best Buy: Dell OptiPlex L255P-01 255W Power Supply - Compatible with Models 760, 780, 960, and 580 DT
 Best Buy: Dell OptiPlex Watt Power Supply R224M OR224M FR610 H255T PW116 PS-5231-5D H235p
+Best Buy: Dell Optiplex 180W Power Supply for Models 3050, 5050, 7050 - L180ES-01, 82DRM
 Best Buy: Dell Optiplex 235W SFF Power Supply Unit - Compatible with Models 380, 580, 760, 780, 960, 980
 Best Buy: Dell Optiplex 240 Watt SFF Computer Power Supply PH3C2 H240AS-00 for Reliable Performance
 Best Buy: Dell Optiplex 240W Power Supply for 3050, 5050, 7050 Models with 6+4Pin Connector
@@ -279,6 +266,7 @@ Best Buy: Eaton 1000VA UPS Battery Backup - (9PX1000RT)
 Best Buy: Eaton 5P Rackmount UPS
 Best Buy: Eaton 5S UPS
 Best Buy: Eaton 5SC UPS
+Best Buy: Eaton 5SC UPS
 Best Buy: Eaton Epdu,1u,ba L21-3-p 12/5-15r
 Best Buy: Eaton ePDU Metered 8-Outlet PDU
 Best Buy: Elite Premium Type 4 Individually Sleeved 2X 8-Pin to PCIe 12V-2x6 600W PSU Cable – Triple-Mesh Paracord
@@ -290,7 +278,6 @@ Best Buy: Extreme Networks 715W Power Supply (XN-ACPWR-715W-FB)
 Best Buy: Extreme Networks 800W Power Supply (XN-ACPWR-800W-R)
 Best Buy: Extreme Networks 800W Power Supply (XN-DCPWR-800W-R)
 Best Buy: Extreme Networks 920W Power Supply (XN-ACPWR-920W)
-Best Buy: Extreme Networks Summit 715W AC PSU FB (10951)
 Best Buy: Extreme Networks Summit 715w Ac Psu Fb - 715 W
 Best Buy: Fractal Design Ion+ 560P Power Supply
 Best Buy: Funcool USB 3.1 Type C Power Adapter 61W Charger For Apple Macbook Laptop Power Supply
@@ -452,13 +439,11 @@ Best Buy: Juniper 550W Power Supply (JPSU-550-C-AC-AFO)
 Best Buy: Juniper Redundant Power Supply (JPSU-920-AC-AFO)
 Best Buy: Kensington SD2400T Thunderbolt 3 Dual 4K Nano Dock with Power Delivery
 Best Buy: LENOVO 200-240Vac 260W POWER SUPPLY 00PC765
-Best Buy: LENOVO REDUNDANT POWER SUPPLY 0A89426
 Best Buy: LENOVO THINKSERVER HOT SWAP REDUNDANT POWER SUPPLY - 0A89427
 Best Buy: LRS-150-24 Switching Power Supply, Single Output, 24V, 6.5A, 156W, 6.26" L x 3.82" W x 1.18" H
 Best Buy: LRS-75-24 Enclosed Switching Power Supply, Single Output, 24V, 3.2A, 76.8W, 3.9" L x 3.82" W x 1.18" H
 Best Buy: Laptopking B140HAN03.2 LCD Display Compatible with ASUS Chromebook Flip C434 C434T C434TA-DSM4T C434TA-DS588T 14" LCD Display Touch Screen Digital Assembly
 Best Buy: Laptopking LCD Screen Replacement for NT140WHM-T00 V8.4 LCD OnCell-Touch Screen Replacement HD 1366X768 LED 14.0" WideScreen Display (Only for V8.4, Not for Others)
-Best Buy: Lenovo - power supply - hot-plug - 750 Watt (7N67A00883)
 Best Buy: Lenovo 135W AC Adapter (Slim Tip)
 Best Buy: Lenovo 180W Power Supply FSP180-30SBV for Reliable Performance
 Best Buy: Lenovo 210W Power Supply for M710t, M720t, M720s, M910t, M920s - Model 00PC746
@@ -495,7 +480,6 @@ Best Buy: MSI Katana GF66 11UE/GF66 11UG DC Power Jack Cable - K1G-3004100-H39 R
 Best Buy: MoKo Case Fit MacBook Pro 13 2016-2020 M1 Chip Released A2289/A2251/A1989/A1706/A1708, Hard Shell Case Slim PC Protective Co
 Best Buy: NEW APC AP7821 PDU Metered Power Distribution Unit 1U 16A 208/230V 8 outlets. 1 Year Warranty
 Best Buy: NEW Cisco PWR-2821-51-AC-IP POE inline power supply for 2821
-Best Buy: NZXT ATX 3.1 1000 Watt 80 Plus Gold Fully Modular Low-Noise Power Supply -White - PA-0G2BW-US
 Best Buy: NZXT ATX 3.1 1000 Watt 80 Plus Gold Fully Modular Power Supply - Black - PA-0G2BB-US
 Best Buy: NZXT ATX 3.1 1200 Watt 80 Plus Gold Fully Modular Low-Noise Power Supply - White - PA-2G2BW-US
 Best Buy: NZXT ATX 3.1 1200 Watt 80 Plus Gold Fully Modular Power Supply - Black - PA-2G2BB-US
@@ -621,7 +605,6 @@ Best Buy: ORSAIR RM1000e Fully Modular Low-Noise ATX Power Supply - ATX 3.0 & PC
 Best Buy: OmniSmart LCD 120V 50/60Hz 1500VA 810W Line-Interactive UPS, Tower, LCD display, USB port, Energy Star V2.0
 Best Buy: Orion 785D Silent Power Supply W/Silent 120mm Fan
 Best Buy: PCIE5.0 Graphics Card Power Supply Adapter Board,1 Pack ATX3.0 12VHPWR 600W 12+4 16P Male to 16P Female UP Angled 180 Degree GPU Power Connector(Black)
-Best Buy: PDU2G SWITCH 0U 5.7KW 208V 21C13 3C19
 Best Buy: PS-SPD-0500NPCWUS-W
 Best Buy: PS1100W (230V/115V)PLATINUM HS PSU
 Best Buy: Philips Respironics Dreamstation MDS-080AAS12 AC Power Supply Adapter - 12V 6.67A 80W
@@ -629,11 +612,9 @@ Best Buy: Power Bar Middle Atlantic PD-915R-PL 9 Out 15A w/Pilot
 Best Buy: Power Supply 66 Watt AC V2 for C890 and C1100 series
 Best Buy: Pyramid Compact Bench Power Supply 50A Variable Linear AC to DC Converter with Adjustable Voltage, Amp Gauge, Volt Meter & USB Port (PSV500)
 Best Buy: QNAP 250W Delta Power Supply
-Best Buy: QNAP 500W Unit for TVS-1271U-RP (SP-B01-500W-S-PSU)
 Best Buy: QNAP Power Supply (PWR-PSU-550W-DT01)
 Best Buy: RPLMNT BATT CART 130
 Best Buy: Rack PDU 2G Switched ZeroU
-Best Buy: Rack PDU, Basic, 0U/1U, 208V, 30A, (4) C19
 Best Buy: Reliable 235W Power Supply for Dell OptiPlex 760, 960, 980 SFF - Model D235ES-00
 Best Buy: Reliable 240W HP ProDesk 400 800 G1/G2 SFF Power Supply for Optimal Performance
 Best Buy: Reliable HP 880 Power Supply Model 901910-003 for Optimal Performance
@@ -673,7 +654,6 @@ Best Buy: StarTech 10 ft Standard Computer Power Cord - NEMA5-15P to C13
 Best Buy: StarTech 12V DC 1.5A Universal Power Adapter
 Best Buy: StarTech 18in SATA Serial ATA Data and Power Combo Cable
 Best Buy: StarTech 1ft Computer Power Cord IEC320 EN 60320 C14 to NEMA 5-15R
-Best Buy: StarTech 2 Port Quad Monitor Dual-Link DVI USB KVM Switch w/ Audio
 Best Buy: StarTech 6.1" PCI Express Power Adapter Cable - (PCIEX68ADAP)
 Best Buy: StarTech Gigabit RJ45 Copper SFP Transceiver Module for HP J8177C (J8177CST)
 Best Buy: StarTech Replacement 12V DC Power Adapter - 12 Volts, 6.5 Amps
@@ -718,6 +698,7 @@ Best Buy: TRENDnet 240 W Single Output IndustrialDIN-Rail Power Supply
 Best Buy: TRENDnet Gigabit PoE+ Injector
 Best Buy: TRENDnet TI-M6024 DIN Rail 24V 60W Power Supply for TI-G50, TI-G62, TI-G80, TI-F11SFP (TIM6024)
 Best Buy: TRENDnet TI-S12048 DIN Rail 48V 120W Power Supply for TI-PG541 (TIS12048)
+Best Buy: TRENDnet TI-S24048 DIN Rail 48V 240W Power Supply for TI-PG80 (TIS24048)
 Best Buy: TRENDnet TI-S48048 48V 480W Output Industrial (TIS48048)
 Best Buy: TRIPP LITE 25FT USB2.0 A/B DEVICE CBL A MALE B M25 (U042-025)
 Best Buy: TRIPP LITE BASIC PDU, 20A, 14 OUTLETS (5-15/20R), 120V, L5-20P/5-20P ADAPTER, 15 FT. CORD, 0U VERTICAL RACK-MOUNT POWER,
@@ -744,7 +725,6 @@ Best Buy: Tripp Lite Heavy-Duty Computer Power Cord, 14AWG 15A (NEMA 5-15P to IE
 Best Buy: Tripp Lite P018-002-ABL Standard Power Cord
 Best Buy: Tripp Lite PDU Metered PDU 1U Rack-Mount Power Supply (PDUMH15AT)
 Best Buy: Tripp Lite PDU Single-Phase 120V Power Supply (PDUV15)
-Best Buy: Tripp Lite PDU Switched 208V-240V 30A C13 16 Outlet L6-30P Horizontal 2URM
 Best Buy: Tripp Lite Piggyback Power Cord, 13A, 16AWG
 Best Buy: Tripp Lite Power Strip Medical Hospital Grade UL1363A 6 Outlet 15A 7ft Cord
 Best Buy: Tripp Lite Protect It! STRIKER 7-Outlet Surge Suppressor
@@ -761,7 +741,7 @@ Best Buy: Tripp Lite Vertical Ower Strip Power Supply (PS361220)
 Best Buy: Ubiquiti Networks Edgepower 150W DC-DC Modular Power Supply - (EP-54V-150W-DC)
 Best Buy: Uncaged Ergonomics Travel Charger Non Surge Cruise Approved Power Strip w/3 AC, 2 USB ports, 1 Fast Charging USB-C, 3ft Cable (WHITE)
 Best Buy: VAYALT 24V 50A 1200W DC Switching Power Supply, Universal Regulated Switching
-Best Buy: Vertiv Liebert Hot-Swap Internal 9 Ah, 288V Lead-Acid Battery for Liebert GXT4-8000RT208 and GXT4-10000RT208 UPS systems
+Best Buy: Waber-by-Tripp Lite 4-Outlet Industrial Power Strip, 6-ft. Cord, Locking Switch
 Best Buy: Wilson DC/DC 6 volt Power Supply - For 470102F, 470108F, 470510F + legacy Wilson mobile boosters
 Best Buy: axGear 45W Power Adapter for MagSafe 2 II Macbook Air A1435 A1465 A1436 A1466
 Best Buy: axGear AC DC Power Adapter 5V 2A 4.0 x 1.7 Power Supply Adapter Charger
@@ -770,6 +750,7 @@ Best Buy: be quiet! Power Zone 1200W Power Supply, 80 Plus® Platinum and Cybene
 Best Buy: iFi iPower Low Noise DC Power Supply 12V
 Vuugo: ASUS Pro WS 2200W Platinum Workstation Fully Modular Power Supply - 80 PLUS Platinum Certified - ATX 3.1 - Dual-Ball Fan Bearings - 4x PCIe 5.1 12V-2x6 Connectors - 4x PCIe 6+2-pin Connectors (ASUS-PRO-WS-2200P)
 Vuugo: COUGAR GX-S550 550W Compact Power Supply - 80PLUS Gold Certified - ATX12V - 2x 6+2-Pin PCI-E Connectors - DC to DC Technology (31GS055.0004P)
+Vuugo: Cooler Master GPU Shield Adapter Cable - Intelligent 12+4-pin Monitoring - Integrated Audible Alarm - Multi-color LED Ring (CMA-CEPC16XXBK1-GL)
 Vuugo: Cooler Master V Platinum 1600 V2 ATX 3.1 1600W Full Modular Power Supply - 80 PLUS Platinum Certified - 135mm zero-RPM Fan - Dual PCIe 5.1 90° 12V-2x6 Cables - 5x PCIe 6+2-Pin Connectors (MPZ-G002-AFAP-BUS)
 Vuugo: InWin IP-S Series FF 300W TFX Power Supply - TFX 12V V2.5 - Multiple +12V Output - 80mm Cooling Fan - 1x 4-Pin FDD - 1x Peripheral - 3x SATA (IP-S300FF1-0 H)
 Vuugo: Thermaltake Toughpower 1500W Gold Semi-Modular Power Supply - 80 PLUS GOLD Certified - ATX12V V2.3 / EPS12V - 135mm Ultra Quiet Fan - Flat Modular Cables - Dual +12V Rail - 10x PCI-E 6+2-Pin Connectors (PS-TPD-1500MPCGUS-1)
