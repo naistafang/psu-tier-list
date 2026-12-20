@@ -278,7 +278,6 @@ Best Buy: Genuine Dell Optiplex 760 780 960 255W Power Supply - Model L255P-01
 Best Buy: Genuine Dell TFX 250W Power Supply for Select Dell and HP Models - Part Numbers 0375CN, 375CN, 3MV8H & More
 Best Buy: Genuine Dell XPS 15 9550 Laptop Battery - 84Wh, 6 Cells, Black
 Best Buy: Genuine Fujitsu Sanken 60W AC Adapter Charger for Scanners - 24V 2.65A with 5.5mm Connector
-Best Buy: Genuine HP 200W Internal Power Supply for 600 G2, 705 G3, and 800 G2 Models
 Best Buy: Genuine HP 240W Power Supply for Compaq DC5100, DC7100, DC7600 - Model 381024-001
 Best Buy: Genuine HP 611481-001 611482-001 613762-001 D10-240P1A 240W SFF Power Supply 508152-001
 Best Buy: Genuine HP Pavilion 590 Desktop 180W Power Supply - Model L08261-002
@@ -328,6 +327,7 @@ Best Buy: HP X361 150W AC Power Supply
 Best Buy: HP Z230S Z230T SFF Computer Power Supply - Model 702309-002 for Reliable Performance
 Best Buy: HP Z420 600W Power Supply DPS-600UB - Reliable Performance for Your Workstation
 Best Buy: HP Z420 600W Power Supply Unit - DPS-600UB A, Part Numbers 623193-003, 632911-003
+Best Buy: HPE 12V/36W AC/DC Power Adapter Type B R3K00A-New
 Best Buy: HPE 800W Flex Slot Platinum Hot Plug Low Halogen Power Supply Kit (P38995B21)
 Best Buy: HPE 850W Power Supply (JL601A#ABA)
 Best Buy: HPE Aruba X371 12VDC 250W 100-240VAC Power Supply
