@@ -17,12 +17,11 @@ Best Buy: 65W AC adapter charger cord for Acer Aspire A317-51G-50QF A315-51-31GK
 Best Buy: 65W AC adapter charger cord for Acer Aspire R7-572 R7-572G R7-371T-74UM
 Best Buy: 6OUTLET POWER STRIP RIGHT ANGLE
 Best Buy: 6ft Heavy Duty Pwr Ext Cord
-Best Buy: 850W GQ Power Supply
 Best Buy: 8Pin PCI Express Male To Dual LP4 4Pin Molex IDE Power Cable Adapter
 Best Buy: 9PX 1.5K RT EBM
 Best Buy: 9PX 1500 120V RT W/NMC 5-15P
+Best Buy: 9PX 1500 RT LV
 Best Buy: 9PX 700 120V RT 5-15P 8OUT
-Best Buy: 9PXM 4KVA SPLIT-PHASE POWER MODULE
 Best Buy: ACER 250W Power Supply with 6-Pin Connector - Model PA-2251-2AB, PA-2251-2, FSP250-20TGPAA
 Best Buy: ALITOVE DC 12V 20A 240W Power Supply Transformer Switch AC 110V/220V to DC 12V 20amp Switching Adapter Converter Drive..
 Best Buy: AMERICAN POWER CONVERSION APC Symmetra LX Intelligence Module SYMIM5
@@ -31,10 +30,10 @@ Best Buy: APC 750VA 600W 120V Corded Electric Rackmount Convertible Black Power 
 Best Buy: APC AP9567 BASIC 100V,120V 15A 10 FT RACK PDU, BASIC, ZERO U, 15A, 100/120V, (14) 5-15
 Best Buy: APC BY SCHNEIDER ELECTRIC BASIC RACK 1U POWER DISTRIBUTION STRIP RACK-MOUNTABLE AC 120 V 10 X POWER NEMA 5-15 AP9562
 Best Buy: APC BY SCHNEIDER ELECTRIC RM PDU BASIC 1U 208V 16A-12 C13 RCPTLS AP9566
-Best Buy: APC Back-UPS RS BR1500GI 1500VA Tower UPS
 Best Buy: APC Power Cord C19 to L6-30P 2.4m (AP9896)
 Best Buy: APC Power Cord Kit (6 Each) Locking C13 to C14 1.8m (AP8706S-NA)
 Best Buy: APC Power Cord Kit (6 ea), Locking, C13 to C14, 1.2m, North America
+Best Buy: APC SMART-UPS ON-LINE 2700 WATTS /3000 VA INPUT 208V /OUTPUT 208V INTERFACE PORT RJ-45 SERIAL SMARTSLOT USB EXTENDED RUN
 Best Buy: APC SRT2200RMXLA SMART-UPS SRT 2200VA RM UPS (RACK-MOUNTABLE) AC 120 V 1.8 KW 2200 VA RS-232, USB OUTPUT CONNECTORS: 7 2
 Best Buy: APC Smart-UPS 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS C 1000VA LCD 120V with SmartConnect
@@ -445,7 +444,6 @@ Best Buy: NZXT ATX 3.1 1000 Watt 80 Plus Gold Fully Modular Power Supply - Black
 Best Buy: NZXT ATX 3.1 1200 Watt 80 Plus Gold Fully Modular Low-Noise Power Supply - White - PA-2G2BW-US
 Best Buy: NZXT ATX 3.1 1200 Watt 80 Plus Gold Fully Modular Power Supply - Black - PA-2G2BB-US
 Best Buy: NZXT ATX 3.1 850 Watt 80 Plus Gold Fully Modular Low-Noise Power Supply - White - PA-8G2BW-US
-Best Buy: NZXT ATX 3.1 850 Watt 80 Plus Gold Fully Modular Power Supply - Black-PA-8G2BB-US
 Best Buy: Netgear APS600Wv2 APS600Wv2 600W Power Supply (APS600W200NES)
 Best Buy: New ASUS K53E K53S K53SD K53SV K54L K54LY DC Jack Power Charging Port
 Best Buy: New ASUS N75E N75S N75F N75L N75SL N75SF DC Jack Power Charging Port
@@ -634,9 +632,7 @@ Best Buy: Thermaltake Smart SP-600AH2NKW ATX12V & EPS12V Power Supply
 Best Buy: Thermaltake ToughPower 1500W ATX 100-240V APFC 80+Gold Black (PS-TPD-1500MPCGUS-1)
 Best Buy: Tripp Lite 12-Outlet Vertical Power Supply (PS361206)
 Best Buy: Tripp Lite 1U Rack-Mount 120V Power Supply (RS1215-20)
-Best Buy: Tripp Lite 3ft Computer Power Cord Cable 5-15P to C13 Heavy Duty 15A 14AWG 3'
 Best Buy: Tripp Lite 600W Line Conditioner w/ AVR / Surge Protection 120V 5A 60Hz 6 Outlet Power Conditioner
-Best Buy: Tripp Lite Isobar Surge Protector Metal 2 Outlet 6' Cord 1410 Joules
 Best Buy: Tripp Lite PDU Metered PDU 1U Rack-Mount Power Supply (PDUMH15AT)
 Best Buy: Tripp Lite PDU Single-Phase 120V Power Supply (PDUV15)
 Best Buy: Tripp Lite Piggyback Power Cord, 13A, 16AWG
@@ -660,8 +656,6 @@ Best Buy: be quiet! Power Zone 1200W Power Supply, 80 Plus® Platinum and Cybene
 Best Buy: iFi iPower Low Noise DC Power Supply 12V
 Vuugo: ASUS Pro WS 2200W Platinum Workstation Fully Modular Power Supply - 80 PLUS Platinum Certified - ATX 3.1 - Dual-Ball Fan Bearings - 4x PCIe 5.1 12V-2x6 Connectors - 4x PCIe 6+2-pin Connectors (ASUS-PRO-WS-2200P)
 Vuugo: COUGAR GX-S550 550W Compact Power Supply - 80PLUS Gold Certified - ATX12V - 2x 6+2-Pin PCI-E Connectors - DC to DC Technology (31GS055.0004P)
-Vuugo: Cooler Master GPU Shield Adapter Cable - Intelligent 12+4-pin Monitoring - Integrated Audible Alarm - Multi-color LED Ring (CMA-CEPC16XXBK1-GL)
-Vuugo: Cooler Master V Platinum 1600 V2 ATX 3.1 1600W Full Modular Power Supply - 80 PLUS Platinum Certified - 135mm zero-RPM Fan - Dual PCIe 5.1 90° 12V-2x6 Cables - 5x PCIe 6+2-Pin Connectors (MPZ-G002-AFAP-BUS)
 Vuugo: InWin IP-S Series FF 300W TFX Power Supply - TFX 12V V2.5 - Multiple +12V Output - 80mm Cooling Fan - 1x 4-Pin FDD - 1x Peripheral - 3x SATA (IP-S300FF1-0 H)
 Vuugo: Thermaltake Toughpower 1500W Gold Semi-Modular Power Supply - 80 PLUS GOLD Certified - ATX12V V2.3 / EPS12V - 135mm Ultra Quiet Fan - Flat Modular Cables - Dual +12V Rail - 10x PCI-E 6+2-Pin Connectors (PS-TPD-1500MPCGUS-1)
 shopRBC: Asus Pro WS 2200 Watt Platinum Power Supply
