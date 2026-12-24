@@ -27,12 +27,10 @@ Best Buy: ALITOVE DC 12V 20A 240W Power Supply Transformer Switch AC 110V/220V t
 Best Buy: AMERICAN POWER CONVERSION APC Symmetra LX Intelligence Module SYMIM5
 Best Buy: APC 10A Power Cord Kit Locking C13 to C14 0.6m (AP8702S-NA)
 Best Buy: APC 750VA 600W 120V Corded Electric Rackmount Convertible Black Power Supplie (SMX750CNC)
-Best Buy: APC AP9567 BASIC 100V,120V 15A 10 FT RACK PDU, BASIC, ZERO U, 15A, 100/120V, (14) 5-15
 Best Buy: APC BY SCHNEIDER ELECTRIC BASIC RACK 1U POWER DISTRIBUTION STRIP RACK-MOUNTABLE AC 120 V 10 X POWER NEMA 5-15 AP9562
 Best Buy: APC BY SCHNEIDER ELECTRIC RM PDU BASIC 1U 208V 16A-12 C13 RCPTLS AP9566
 Best Buy: APC Power Cord C19 to L6-30P 2.4m (AP9896)
 Best Buy: APC Power Cord Kit (6 Each) Locking C13 to C14 1.8m (AP8706S-NA)
-Best Buy: APC Power Cord Kit (6 ea), Locking, C13 to C14, 1.2m, North America
 Best Buy: APC SMART-UPS ON-LINE 2700 WATTS /3000 VA INPUT 208V /OUTPUT 208V INTERFACE PORT RJ-45 SERIAL SMARTSLOT USB EXTENDED RUN
 Best Buy: APC SRT2200RMXLA SMART-UPS SRT 2200VA RM UPS (RACK-MOUNTABLE) AC 120 V 1.8 KW 2200 VA RS-232, USB OUTPUT CONNECTORS: 7 2
 Best Buy: APC Smart-UPS 1000VA LCD 120V with SmartConnect
@@ -244,7 +242,6 @@ Best Buy: Delta Electronics 500W Switching Power Supply Module DPS-500AB-9 A for
 Best Buy: Dymo AC Adapter
 Best Buy: EPower 600W ATX12V 2.3 Single 120mm Cooling Fan (EP-600PM)
 Best Buy: EVGA 1000 GQ Power Supply
-Best Buy: EVGA 500 W1 ATX12/EPS12V 80+ 500W Power Supply
 Best Buy: EXP GDC FLEX(1U) to SFX Bracket SFX to FLEX Adapter Holder for TH3P4G3 Thunderbolt-Compatible GPU Do
 Best Buy: Eaton 1000VA UPS Battery Backup - (9PX1000RT)
 Best Buy: Eaton 5S UPS
@@ -432,6 +429,7 @@ Best Buy: Lian Li RS 1200W Rotational Shift Fully Modular ATX Power Supply (W/ U
 Best Buy: Lian Li RS 1200W Rotational Shift Fully Modular ATX Power Supply (W/ USB Fan Hub) 90° AC Inlet, Cybenetics Platinum, 80+ Gold, ATX 3.1, PCIe 5.1, 12V-2×6 Cable, White
 Best Buy: Lian-Li AC LANCOOL II-1X Vertical GPU kit for LANCOOL II-X and LANCOOL II-W
 Best Buy: Lian-Li Cable PW8-1W 8-pin(6+2) SILICONE/TPE Addressable RGB VGA power cable Retail
+Best Buy: Liebert GXT5 48V UPS Replacement Battery Kit GXT5-48VBATKIT
 Best Buy: MAG A1000GL PCIE5 WHITE, USA, 1000W, Fully-Modular, 80 Plus Gold, Standard ++ noise rating power supply, 10-year warranty
 Best Buy: MONTECH BETA 2 550W Power Supply, ATX 3.1 Ready, 80+ Bronze Certified, DC-to-DC Stability, Industrial Japanese Main Capacitor, Full Protection Suite (BETA2550W)
 Best Buy: MSI GF65 Thin 9sexr-229fr Gaming Laptop DC Power Jack Charging Port Replacement
@@ -566,6 +564,7 @@ Best Buy: OmniSmart LCD 120V 50/60Hz 1500VA 810W Line-Interactive UPS, Tower, LC
 Best Buy: Orion 785D Silent Power Supply W/Silent 120mm Fan
 Best Buy: PCIE5.0 Graphics Card Power Supply Adapter Board,1 Pack ATX3.0 12VHPWR 600W 12+4 16P Male to 16P Female UP Angled 180 Degree GPU Power Connector(Black)
 Best Buy: PS-SPD-0500NPCWUS-W
+Best Buy: Perko Compact Medium Duty Battery Selector Switch with Key Lock - 8512DP
 Best Buy: Philips Respironics Dreamstation MDS-080AAS12 AC Power Supply Adapter - 12V 6.67A 80W
 Best Buy: Power Bar Middle Atlantic PD-915R-PL 9 Out 15A w/Pilot
 Best Buy: Pyramid Compact Bench Power Supply 50A Variable Linear AC to DC Converter with Adjustable Voltage, Amp Gauge, Volt Meter & USB Port (PSV500)
@@ -619,7 +618,6 @@ Best Buy: TRENDnet Gigabit PoE+ Injector
 Best Buy: TRENDnet TI-M6024 DIN Rail 24V 60W Power Supply for TI-G50, TI-G62, TI-G80, TI-F11SFP (TIM6024)
 Best Buy: TRENDnet TI-S12048 DIN Rail 48V 120W Power Supply for TI-PG541 (TIS12048)
 Best Buy: TRENDnet TI-S24048 DIN Rail 48V 240W Power Supply for TI-PG80 (TIS24048)
-Best Buy: TRIPP LITE PS-615-HG-OEM 15-Amp Power Strip Hospital
 Best Buy: TRIPP LITE Protect It Power Strip 4 NEMA 5-15R TLM406NC
 Best Buy: Tablet Case - FRANCIS-R - iPad Air 2020 - Childproof - EVA Silicone - Orange
 Best Buy: Technology PP08 Universal SFX to ATX Power Supply Adapter Bracket, Black, SST-PP08B
@@ -632,7 +630,9 @@ Best Buy: Thermaltake Smart SP-600AH2NKW ATX12V & EPS12V Power Supply
 Best Buy: Thermaltake ToughPower 1500W ATX 100-240V APFC 80+Gold Black (PS-TPD-1500MPCGUS-1)
 Best Buy: Tripp Lite 12-Outlet Vertical Power Supply (PS361206)
 Best Buy: Tripp Lite 1U Rack-Mount 120V Power Supply (RS1215-20)
+Best Buy: Tripp Lite 3ft Computer Power Cord Cable 5-15P to C13 Heavy Duty 15A 14AWG 3'
 Best Buy: Tripp Lite 600W Line Conditioner w/ AVR / Surge Protection 120V 5A 60Hz 6 Outlet Power Conditioner
+Best Buy: Tripp Lite Isobar Surge Protector Metal 2 Outlet 6' Cord 1410 Joules
 Best Buy: Tripp Lite PDU Metered PDU 1U Rack-Mount Power Supply (PDUMH15AT)
 Best Buy: Tripp Lite PDU Single-Phase 120V Power Supply (PDUV15)
 Best Buy: Tripp Lite Piggyback Power Cord, 13A, 16AWG
