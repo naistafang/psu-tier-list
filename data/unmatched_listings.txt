@@ -31,16 +31,14 @@ Best Buy: APC 750VA 600W 120V Corded Electric Rackmount Convertible Black Power 
 Best Buy: APC AP9567 BASIC 100V,120V 15A 10 FT RACK PDU, BASIC, ZERO U, 15A, 100/120V, (14) 5-15
 Best Buy: APC BY SCHNEIDER ELECTRIC BASIC RACK 1U POWER DISTRIBUTION STRIP RACK-MOUNTABLE AC 120 V 10 X POWER NEMA 5-15 AP9562
 Best Buy: APC BY SCHNEIDER ELECTRIC RM PDU BASIC 1U 208V 16A-12 C13 RCPTLS AP9566
-Best Buy: APC Back-UPS RS BR1500GI 1500VA Tower UPS
+Best Buy: APC Back-UPS 650VA UPS Battery Backup & Surge Protector - BE650G1, Black
 Best Buy: APC Power Cord C19 to L6-30P 2.4m (AP9896)
 Best Buy: APC Power Cord Kit (6 Each) Locking C13 to C14 1.8m (AP8706S-NA)
-Best Buy: APC Power Cord Kit (6 ea), Locking, C13 to C14, 1.2m, North America
 Best Buy: APC SMART-UPS ON-LINE 2700 WATTS /3000 VA INPUT 208V /OUTPUT 208V INTERFACE PORT RJ-45 SERIAL SMARTSLOT USB EXTENDED RUN
 Best Buy: APC SRT2200RMXLA SMART-UPS SRT 2200VA RM UPS (RACK-MOUNTABLE) AC 120 V 1.8 KW 2200 VA RS-232, USB OUTPUT CONNECTORS: 7 2
 Best Buy: APC Smart-UPS 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS C 1000VA LCD 120V with SmartConnect
 Best Buy: APC Smart-UPS X 2200VA Rack/Tower LCD 200-240V
-Best Buy: APC Standard Power Cord
 Best Buy: APC by Schneider Electric Replacement Battery Cartridge #163 APCRBC163
 Best Buy: APC by Schneider Electric Smart-UPS 750VA LCD 120V with SmartConnect
 Best Buy: APC by Schneider Electric Smart-UPS SRT 1500VA 120V
@@ -140,6 +138,8 @@ Best Buy: CYBERPOWER METERED PDU 120V 30A L5-30P 0U (PDU30MVT24F)
 Best Buy: CYBERPOWER UPS REPL BAT CART 12V 8AH 2P 18M WTY (RB1280X2A)
 Best Buy: Charge two devices at once with the DLP2607Q/37 67.5W USB-C and USB-A wall charger. Featuring fast charging technology, a compact foldable design, and universal compatibility with
 Best Buy: Cisco Power Module (PWR-C6-1KWAC=)
+Best Buy: Cisco Power Supply
+Best Buy: Cisco Power Supply
 Best Buy: Cooler Master V Platinum 1600W V2 ATX 3.1 Full Modular PSU, 80+ Platinum, Dual 90° 12V-2x6 For Dual RTX 4000 Support , Purple Anodic-Coated Heat Sink, Mobius Fan
 Best Buy: CoolerMaster Power Supply MPY-8501-SFHAGV-US V SFX Gold 850 80+GoldFull Modular Retail
 Best Buy: Coolmax ZX-500 500W 80Plus ATX12V/EPS12V, 140mm fan, SLI ready Power Supply_Black color
@@ -238,10 +238,8 @@ Best Buy: Delta Electronics 250W Switching Power Supply DPS-250AB-81 A - Reliabl
 Best Buy: Delta Electronics 500W Switching Power Supply Module DPS-500AB-9 A for Servers
 Best Buy: Digi AC Power Supply - 5VDC
 Best Buy: EPower 600W ATX12V 2.3 Single 120mm Cooling Fan (EP-600PM)
-Best Buy: EVGA 500 W1 ATX12/EPS12V 80+ 500W Power Supply
 Best Buy: EXP GDC FLEX(1U) to SFX Bracket SFX to FLEX Adapter Holder for TH3P4G3 Thunderbolt-Compatible GPU Do
 Best Buy: Eaton 1000VA UPS Battery Backup - (9PX1000RT)
-Best Buy: Eaton 5SC UPS
 Best Buy: Elite Premium Type 4 Individually Sleeved 2X 8-Pin to PCIe 12V-2x6 600W PSU Cable – Triple-Mesh Paracord
 Best Buy: Elite Premium Type 4 Individually Sleeved 2X 8-Pin to PCIe 12V-2x6 600W PSU Cable – Triple-Mesh Paracord
 Best Buy: Extech 382213 Digital Triple Output DC Power Supply
@@ -554,6 +552,7 @@ Best Buy: Power Bar Middle Atlantic PD-915R-PL 9 Out 15A w/Pilot
 Best Buy: Pyramid Compact Bench Power Supply 50A Variable Linear AC to DC Converter with Adjustable Voltage, Amp Gauge, Volt Meter & USB Port (PSV500)
 Best Buy: RPLMNT BATT CART 130
 Best Buy: Rack PDU 2G Switched ZeroU
+Best Buy: Raspberry Pi 5 27W USB-C Power Supply - 5V, 9V, 12V, 15V Power Delivery for Raspberry Pi 4/5 - US/Canada Plug
 Best Buy: Reliable 235W Power Supply for Dell OptiPlex 760, 960, 980 SFF - Model D235ES-00
 Best Buy: Reliable 240W HP ProDesk 400 800 G1/G2 SFF Power Supply for Optimal Performance
 Best Buy: Reliable HP 880 Power Supply Model 901910-003 for Optimal Performance
@@ -634,4 +633,7 @@ Best Buy: iFi iPower Low Noise DC Power Supply 12V
 Vuugo: ASUS Pro WS 2200W Platinum Workstation Fully Modular Power Supply - 80 PLUS Platinum Certified - ATX 3.1 - Dual-Ball Fan Bearings - 4x PCIe 5.1 12V-2x6 Connectors - 4x PCIe 6+2-pin Connectors (ASUS-PRO-WS-2200P)
 Vuugo: COUGAR GX-S550 550W Compact Power Supply - 80PLUS Gold Certified - ATX12V - 2x 6+2-Pin PCI-E Connectors - DC to DC Technology (31GS055.0004P)
 Vuugo: InWin IP-S Series FF 300W TFX Power Supply - TFX 12V V2.5 - Multiple +12V Output - 80mm Cooling Fan - 1x 4-Pin FDD - 1x Peripheral - 3x SATA (IP-S300FF1-0 H)
+Vuugo: SeaSonic HELA 3000Rz 3000W Fully Modular ATX Power Supply - ATX 3.1 - 80 PLUS Platinum Certified - Silent 140mm DBB Fan - 4x 12V-2x6 PCIe Gen5 Connectors - 7x PCIe 6+2-pin Connectors (HA3000R-PM)
+Vuugo: SilverStone HELA 1000Rz 1000W Fully Modular ATX Power Supply - ATX 3.1 - 80 PLUS Platinum Certified - Silent 135mm FDB Fan - 1x 12V-2x6 PCIe Gen5 Connector - 5x PCIe 6+2-pin Connectors (HA1000R-PM)
+Vuugo: SilverStone TX400x Gold 400W TFX Power Supply - 80 PLUS Gold Certified - Single 80mm HYB Ultra-Quiet Fan Design - Single +12V Rail - 2x PCIe 6+2-pin Connectors (TX400-GF)
 Vuugo: Thermaltake Toughpower 1500W Gold Semi-Modular Power Supply - 80 PLUS GOLD Certified - ATX12V V2.3 / EPS12V - 135mm Ultra Quiet Fan - Flat Modular Cables - Dual +12V Rail - 10x PCI-E 6+2-Pin Connectors (PS-TPD-1500MPCGUS-1)
